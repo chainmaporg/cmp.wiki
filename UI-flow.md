@@ -41,7 +41,7 @@ Now if any other developer goes to the job board he can see the list of jobs (so
 Based on their internal communication, Employer will award the job to a developer. 
 To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Award Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
 
-## (5) Accept a Job
+## (5) Job Start/End
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
 
 ## (6) Complete a Job
