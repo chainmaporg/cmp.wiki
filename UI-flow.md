@@ -56,4 +56,6 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 We should be able show a report with top ranged employer and developer. We highlight the trend of the ranking (daily).
 
+## (9) Employer un-post a job
 
+The job is not available.
