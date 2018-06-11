@@ -22,6 +22,8 @@ User Signup form fields:
 
 Now if user submits the forms, Then based on user's input data, User account will be created. If user checks the first check box then a company account will also be created.
 
+[pre-screen] - Home page
+[Post-screen] - The profile page
 
 ## (2) Job Posting form
 After sign up, user will login to his system. If user wants to post a job, then he will click the button 'Post a job'. Then a form will appear, where he will be needed to fill up the following fields to post a job.
@@ -34,28 +36,53 @@ After sign up, user will login to his system. If user wants to post a job, then 
 
 After pressing the submit button Job will be saved in database and posted to the job board. After that, the view shall be switched to job board view with the latest post details (like what developer would see).
 
+[pre-screen] - The menu with "post job" option
+[Post-screen] - Job board
+
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
+
+[pre-screen] - The menu with "job board" option
+[after-screen] - same
 
 ## (4) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
 To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Award Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
 
+[pre-screen] - profile page
+[after-screen] - profile page
+
 ## (5) Job Start
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
+
+[pre-screen] - profile page
+[after-screen] - profile page
 
 ## (6) Job end
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
 
+[pre-screen] - profile page
+[after-screen] - profile page
 
 ## (7) Developer Profile 
 
 The developer should be able to see his profile in his profile page and see Jobs in the Job boards and when he find one job interested and he shall save to his favorites for his late usage or follow up.
 
+[pre-screen] - sign-on form
+[after-screen] - Profile
+
+
 ## (8) Top ranked developers and employer report
 
 We should be able show a report with top ranged employer and developer. We highlight the trend of the ranking (daily).
 
+[pre-screen] - menu items called "rabking"
+[after-screen] - ranking page
+
 ## (9) Employer un-post a job
 
 The job is not available.
+
+[pre-screen] - Profile
+[after-screen] - Profile
+
