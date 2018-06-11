@@ -47,7 +47,7 @@ Now if any other developer goes to the job board he can see the list of jobs (so
 
 ## (4) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
-To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Award Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
+To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Assign a Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
 
 [pre-screen] - profile page
 [after-screen] - profile page
