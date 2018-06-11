@@ -35,9 +35,10 @@ After sign up, user will login to his system. If user wants to post a job, then 
 After pressing the submit button Job will be saved in database and posted to the job board. After that, the view shall be switched to job board view with the latest post details (like what developer would see).
 
 ## (3) Job Board
-Now if any other developer goes to the job board he can see the job. And from that job posting, developer will try to contact with the employer to get the job. Based on their internal communication, Employer will award the job to a developer. 
+Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
 
 ## (4) Award a Job
+Based on their internal communication, Employer will award the job to a developer. 
 To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Award Job'. Then in the system, a job history will be created and job status will be changed to 'Employer Accepts Application'.
 
 ## (5) Accept a Job
