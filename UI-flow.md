@@ -5,11 +5,11 @@ User Signup form fields:
 1. Select Company.  (drop down to select a company)
 (there will also be check box to know whether user want to create a company or not. if user checks that, that means user wants to create a company rather then selecting company from the drop down.Then some more form fields will appear:
 
-a. Company Name
-b. Company information
-c. Company Email
-d. Company phone no
-e. Company website
+* a. Company Name
+* b. Company information
+* c. Company Email
+* d. Company phone no
+* e. Company website
 
 2. User First Name
 3. User Last Name
