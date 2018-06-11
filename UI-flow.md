@@ -32,7 +32,7 @@ After sign up, user will login to his system. If user wants to post a job, then 
 4. Job length
 5. A checkbox to decide whether this job required any reviewer or not.
 
-After pressing the submit button Job will be saved in database and posted to the job board.
+After pressing the submit button Job will be saved in database and posted to the job board. After that, the view shall be switched to job board view with the latest post details (like what developer would see).
 
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the job. And from that job posting, developer will try to contact with the employer to get the job. Based on their internal communication, Employer will award the job to a developer. 
