@@ -51,3 +51,9 @@ Developer will complete the project and send that to the employer internally and
 ## (7) Developer Profile 
 
 The developer should be able to see his profile in his profile page and see Jobs in the Job boards and when he find one job interested and he shall save to his favorites for his late usage or follow up.
+
+## (8) Top ranked developers and employer report
+
+We should be able show a report with top ranged employer and developer. We highlight the trend of the ranking (daily).
+
+
