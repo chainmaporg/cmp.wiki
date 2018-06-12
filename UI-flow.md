@@ -86,3 +86,8 @@ The job is not available.
 [pre-screen] - Profile
 [after-screen] - Profile
 
+## Reference Sites:
+
+https://bountyone.io/
+
+https://gitcoin.co/
