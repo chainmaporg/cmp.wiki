@@ -58,7 +58,7 @@ Now the developer will get a notification based on that action where the develop
 [pre-screen] - profile page
 [after-screen] - profile page
 
-## (6) Job end
+## (6) Job end (optional flow)
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
 
 [pre-screen] - profile page
