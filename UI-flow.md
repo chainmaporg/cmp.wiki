@@ -24,6 +24,7 @@ Now if user submits the forms, Then based on user's input data, User account wil
 
 [pre-screen] - Home page
 [Post-screen] - The profile page
+[Token Incentive] - None
 
 ## (2) Job Posting form
 After sign up, user will login to his system. If user wants to post a job, then he will click the button 'Post a job'. Then a form will appear, where he will be needed to fill up the following fields to post a job.
@@ -38,12 +39,14 @@ After pressing the submit button Job will be saved in database and posted to the
 
 [pre-screen] - The menu with "post job" option
 [Post-screen] - Job board
+[Token Incentive] - Yes (for the job posting entity, but not for employer)
 
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
 
 [pre-screen] - The menu with "job board" option
 [after-screen] - same
+[Token Incentive] - None
 
 ## (4) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
@@ -51,18 +54,21 @@ To do that, Employer will go that job posting, and there will be developer list,
 
 [pre-screen] - profile page
 [after-screen] - profile page
+[Token Incentive] - Yes
 
 ## (5) Job Start
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
 
 [pre-screen] - profile page
 [after-screen] - profile page
+[Token Incentive] - Yes
 
 ## (6) Job end (optional flow)
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
 
 [pre-screen] - profile page
 [after-screen] - profile page
+[Token Incentive] - Yes
 
 ## (7) Developer Profile 
 
@@ -70,6 +76,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 [pre-screen] - sign-on form
 [after-screen] - Profile
+[Token Incentive] - Yes (for the job posting)
 
 
 ## (8) Top ranked developers and employer report
@@ -78,6 +85,7 @@ We should be able show a report with top ranged employer and developer. We highl
 
 [pre-screen] - menu items called "ranking"
 [after-screen] - ranking page
+[Token Incentive] - Yes (for top 5% developers/employers)
 
 ## (9) Employer un-post a job
 
@@ -85,6 +93,7 @@ The job is not available.
 
 [pre-screen] - Profile
 [after-screen] - Profile
+[Token Incentive] - None
 
 ## Reference Sites:
 
