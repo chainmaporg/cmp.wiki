@@ -1,3 +1,9 @@
+## (0) Token incentive in general
+* Any positive effects should be rewarded
+* Fixed time windows (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
+* Total tokens is 1billion, called CMAP
+* Each account has one wallet
+
 ## (1) Employer or User Sign up form
 
 User Signup form fields:
@@ -24,6 +30,7 @@ Now if user submits the forms, Then based on user's input data, User account wil
 
 [pre-screen] - Home page
 [Post-screen] - The profile page
+
 [Token Incentive] - None
 
 ## (2) Job Posting form
@@ -39,13 +46,15 @@ After pressing the submit button Job will be saved in database and posted to the
 
 [pre-screen] - The menu with "post job" option
 [Post-screen] - Job board
-[Token Incentive] - Yes (for the job posting entity, but not for employer)
+
+[Token Incentive] - None
 
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
 
 [pre-screen] - The menu with "job board" option
 [after-screen] - same
+
 [Token Incentive] - None
 
 ## (4) Employer assign a job
@@ -61,6 +70,7 @@ Now the developer will get a notification based on that action where the develop
 
 [pre-screen] - profile page
 [after-screen] - profile page
+
 [Token Incentive] - Yes
 
 ## (6) Job end (optional flow)
@@ -68,6 +78,7 @@ Developer will complete the project and send that to the employer internally and
 
 [pre-screen] - profile page
 [after-screen] - profile page
+
 [Token Incentive] - Yes
 
 ## (7) Developer Profile 
@@ -76,15 +87,17 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 [pre-screen] - sign-on form
 [after-screen] - Profile
-[Token Incentive] - Yes (for the job posting)
+
+[Token Incentive] - None
 
 
 ## (8) Top ranked developers and employer report
 
-We should be able show a report with top ranged employer and developer. We highlight the trend of the ranking (daily).
+We should be able show a report with top ranged employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
 [pre-screen] - menu items called "ranking"
 [after-screen] - ranking page
+
 [Token Incentive] - Yes (for top 5% developers/employers)
 
 ## (9) Employer un-post a job
@@ -93,6 +106,7 @@ The job is not available.
 
 [pre-screen] - Profile
 [after-screen] - Profile
+
 [Token Incentive] - None
 
 ## Reference Sites:
