@@ -4,7 +4,7 @@
 * Total tokens is 100 millions, called CMAP
 * Each account has one wallet
 * CMAP token can be exchanged with other popular tokens such as eth (put on exchange)
-* CMAP token can be used in our system to buy things cheaper (training discount, event ticket...)
+* CMAP token can be used in our system to buy training materials for free or event ticket for free.
 
 ## (1) Employer or User Sign up form
 
