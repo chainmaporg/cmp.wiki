@@ -1,9 +1,11 @@
 ## (0) Token incentive in general
 * Any positive effects should be rewarded
-* Fixed time windows (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
+* Fixed time windows - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
+* For each window, there are active transactions we care, we only generate rewarded tokens by smart contract
 * Total tokens is 100 millions, called CMAP
 * Each account has one wallet
 * CMAP token can be used in our system to buy training materials for free or event ticket for free
+
 * CMAP token can be exchanged with other popular tokens such as ETH (put on exchange) - future plan
 
 ## (1) Employer or User Sign up form
@@ -146,16 +148,17 @@ A. When developer goes to the challenge board, he can see the challenges sorted 
 
 B. If he clicks on that specific challenges he will be redirected to the challenge details pages with multiple answers available to see. And for any answer, there will be two button, 'Like', 'Dislike'. Use one simple window is fine so the person can see all in one window.
 
+Note: A developer can give the answer of his own challenge but wait for for next day and also can not vote of his own challenge.
+
   **API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
 
   **Flow**: UI->Service->MySQL (Table of Answer)
 
-C. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
 
-[Token Incentive] - Yes
+[Token Incentive] - We have the 
 
   **API**: post the vote for that answer - bool vote(answerId, choice)
 
