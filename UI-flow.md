@@ -136,7 +136,16 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 
 ## (12) Community users vote the answer of the posted challenge
 
-When developer goes to the challenge board, he can see the challenge. If he clicks on that specific challanges he will be redirected to the challenge details pages, where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
+A. When developer goes to the challenge board, he can see the challenges. 
+`API: Get all challenges and return a list of challenge objects- [] getChallenges(void) 
+ Flow: UI->Service->MySQL
+`
+
+B. If he clicks on that specific challanges he will be redirected to the challenge details pages where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. 
+
+`API: Get all challenges and return a list of challenge objects- [] getChallenges(void) `
+
+C. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
