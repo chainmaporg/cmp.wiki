@@ -143,7 +143,7 @@ When developer goes to the challenge board, he can see the challenge. If he clic
 
 [Token Incentive] - Yes
 
-## (12) Hottest Job posting and challenge
+## (13) Hottest Job posting and challenge
 
 We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
