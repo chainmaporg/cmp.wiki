@@ -6,6 +6,7 @@ Job posting to be filled.
 * (4) ChainMap account can get tokens
 * (5) Developers can post their questions and answers and get votes
 * (6) The voters shall get the 10% of the commissions of the rewarded tokens if they are on the winning side
+* (7) In the time window, we reward the hottest questions
 
 
 
