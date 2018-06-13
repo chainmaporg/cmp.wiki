@@ -137,9 +137,10 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 ## (12) Community users vote the answer of the posted challenge
 
 A. When developer goes to the challenge board, he can see the challenges. 
-`API: Get all challenges and return a list of challenge objects- [] getChallenges(void) 
- Flow: UI->Service->MySQL
-`
+
+**API**: Get all challenges and return a list of challenge objects- [] getChallenges(void) 
+
+**Flow**: UI->Service->MySQL
 
 B. If he clicks on that specific challanges he will be redirected to the challenge details pages where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. 
 
