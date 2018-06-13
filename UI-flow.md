@@ -115,11 +115,12 @@ The job is not available.
 
 
 
-## (10) Employer or Developer post a Challenge
+## (10) User posts a Challenge
 
-When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge form page:
+When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge page with:
 
 1. Challenge Description
+2. Challenge vote window selection -  for the vote to be executed during the window, and we disable the voting after the window (for example 1 day...)
 
 [pre-screen] - Challenge board
 [after-screen] - Challenge board
@@ -158,14 +159,24 @@ Note: A developer can give the answer of his own challenge but wait for for next
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
 
-[Token Incentive] - We have the 
+[Token Incentive] - Rewarded entities (answer)
 
   **API**: post the vote for that answer - bool vote(answerId, choice)
 
   **Flow**: UI->Service->MySQL (Table of Vote)
 
 
-## (13) Hottest Job posting and challenge
+## (13) After voting window pass, we reward the best answer with most positive votes ([likes]-[dislikes]) and popular votes.
+
+[Token Incentive] - Rewarded entities (the user posting the popular answer and the voters with popular answer)
+
+  **API**: bool rewardAnswer(accountId, txId);bool rewardVoter(accountId,txId)
+
+  **Flow**: Backend trigger during the reward time.
+
+
+
+## (14) Hottest Job posting and challenge
 
 We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
