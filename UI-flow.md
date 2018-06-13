@@ -109,6 +109,40 @@ The job is not available.
 
 [Token Incentive] - None
 
+
+
+## (10) Employer or Developer post a Question
+
+When developer goes to the question board, there will be button 'Post a question'. That button will redirect the user to the Question form page:
+
+1. Question Description
+
+[pre-screen] - Question board
+[after-screen] - Question board
+
+[Token Incentive] - None
+
+
+## (10) Employer or Developer Answer the posted question
+
+When developer goes to the question board, he can see the question. And if he wants to answer any of these questions, he will go to the question details page. There will be a "Answer" button through which developer can answer the question.
+
+[pre-screen] - Question Page
+[after-screen] - Question Page
+
+[Token Incentive] - Yes
+
+## (11) Employer or Developer vote the answer of the posted question
+
+When developer goes to the question board, he can see the question. IF he clicks on that specific question he will be redirected to the question details pages, where he can also see the answers what other developers already given. There will be two button, 'UpVote', 'Downvote'. Developer can vote the answer. A developer can't give the answer of his own question and also can not vote of his own answer.
+
+[pre-screen] - Question Page
+[after-screen] - Question Page
+
+[Token Incentive] - Yes
+
+
+
 ## Reference Sites:
 
 https://bountyone.io/
