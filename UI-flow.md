@@ -111,11 +111,11 @@ The job is not available.
 
 
 
-## (10) Employer or Developer post a Question
+## (10) Employer or Developer post a Challenge
 
-When developer goes to the question board, there will be button 'Post a question'. That button will redirect the user to the Question form page:
+When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge form page:
 
-1. Question Description
+1. Challenge Description
 
 [pre-screen] - Question board
 [after-screen] - Question board
@@ -123,18 +123,20 @@ When developer goes to the question board, there will be button 'Post a question
 [Token Incentive] - None
 
 
-## (10) Employer or Developer Answer the posted question
+## (10) Any user answer the posted challenge
 
-When developer goes to the question board, he can see the question. And if he wants to answer any of these questions, he will go to the question details page. There will be a "Answer" button through which developer can answer the question.
+These challenges should related with the current hot blockchain skill related. So we shall have a picklist for a category for the selection of the category (limit to 7-8 well divided developer skill categories)
+
+When developer goes to the challenge board, he can see the challenge. And if he wants to answer any of these challenges, he will go to the challenge details page. There will be a "Answer" button through which developer can answer the question.
 
 [pre-screen] - Question Page
 [after-screen] - Question Page
 
 [Token Incentive] - Yes
 
-## (11) Employer or Developer vote the answer of the posted question
+## (11) Community users vote the answer of the posted challenge
 
-When developer goes to the question board, he can see the question. IF he clicks on that specific question he will be redirected to the question details pages, where he can also see the answers what other developers already given. There will be two button, 'UpVote', 'Downvote'. Developer can vote the answer. A developer can't give the answer of his own question and also can not vote of his own answer.
+When developer goes to the challenge board, he can see the challenge. If he clicks on that specific challanges he will be redirected to the challenge details pages, where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
 [pre-screen] - Question Page
 [after-screen] - Question Page
