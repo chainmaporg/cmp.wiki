@@ -93,7 +93,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 ## (8) Top ranked developers, employer report
 
-We should be able show a report with top ranged employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
+We should be able show a report with top ranked employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
 [pre-screen] - menu items called "ranking"
 [after-screen] - ranking page
@@ -143,7 +143,7 @@ When developer goes to the challenge board, he can see the challenge. If he clic
 
 [Token Incentive] - Yes
 
-## (12) Hottest Job posting and Challenge
+## (12) Hottest Job posting and challenge
 
 We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
