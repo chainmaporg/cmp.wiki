@@ -3,8 +3,8 @@
 * Fixed time windows (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
 * Total tokens is 100 millions, called CMAP
 * Each account has one wallet
+* CMAP token can be used in our system to buy training materials for free or event ticket for free
 * CMAP token can be exchanged with other popular tokens such as ETH (put on exchange) - future plan
-* CMAP token can be used in our system to buy training materials for free or event ticket for free.
 
 ## (1) Employer or User Sign up form
 
