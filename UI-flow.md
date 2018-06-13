@@ -123,7 +123,7 @@ When developer goes to the question board, there will be button 'Post a Challeng
 [Token Incentive] - None
 
 
-## (10) Any user answer the posted challenge
+## (11) Any user answer the posted challenge
 
 These challenges should related with the current hot blockchain skill related. So we shall have a picklist for a category for the selection of the category (limit to 7-8 well divided developer skill categories)
 
@@ -134,7 +134,7 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 
 [Token Incentive] - Yes
 
-## (11) Community users vote the answer of the posted challenge
+## (12) Community users vote the answer of the posted challenge
 
 When developer goes to the challenge board, he can see the challenge. If he clicks on that specific challanges he will be redirected to the challenge details pages, where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
