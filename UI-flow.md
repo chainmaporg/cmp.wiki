@@ -91,7 +91,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 [Token Incentive] - None
 
 
-## (8) Top ranked developers and employer report
+## (8) Top ranked developers, employer report
 
 We should be able show a report with top ranged employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
@@ -117,8 +117,8 @@ When developer goes to the question board, there will be button 'Post a Challeng
 
 1. Challenge Description
 
-[pre-screen] - Question board
-[after-screen] - Question board
+[pre-screen] - Challenge board
+[after-screen] - Challenge board
 
 [Token Incentive] - None
 
@@ -129,8 +129,8 @@ These challenges should related with the current hot blockchain skill related. S
 
 When developer goes to the challenge board, he can see the challenge. And if he wants to answer any of these challenges, he will go to the challenge details page. There will be a "Answer" button through which developer can answer the question.
 
-[pre-screen] - Question Page
-[after-screen] - Question Page
+[pre-screen] - Challenge Page
+[after-screen] - Challenge Page
 
 [Token Incentive] - Yes
 
@@ -138,8 +138,17 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 
 When developer goes to the challenge board, he can see the challenge. If he clicks on that specific challanges he will be redirected to the challenge details pages, where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
-[pre-screen] - Question Page
-[after-screen] - Question Page
+[pre-screen] - Challenge Page
+[after-screen] - Challenge Page
+
+[Token Incentive] - Yes
+
+## (12) Hottest Job posting and Challenge
+
+We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
+
+[pre-screen] - Job ranking Page
+[after-screen] - Job ranking Page
 
 [Token Incentive] - Yes
 
