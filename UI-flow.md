@@ -1,7 +1,7 @@
 ## (0) Token incentive in general
 * Any positive effects should be rewarded
 * Fixed time windows (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
-* Total tokens is 1billion, called CMAP
+* Total tokens is 100 millions, called CMAP
 * Each account has one wallet
 
 ## (1) Employer or User Sign up form
@@ -138,15 +138,15 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 
 A. When developer goes to the challenge board, he can see the challenges sorted by the datetime
 
-**API**: Get all challenges and return a sorted list of challenge objects- [] getChallenges(void) 
+  **API**: Get all challenges and return a sorted list of challenge objects- [] getChallenges(void) 
 
-**Flow**: UI->Service->MySQL (Table of challenge)
+  **Flow**: UI->Service->MySQL (Table of challenge)
 
 B. If he clicks on that specific challenges he will be redirected to the challenge details pages with multiple answers available to see. And for any answer, there will be two button, 'Like', 'Dislike'. Use one simple window is fine so the person can see all in one window.
 
-**API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
+  **API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
 
-**Flow**: UI->Service->MySQL (Table of Answer)
+  **Flow**: UI->Service->MySQL (Table of Answer)
 
 C. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
@@ -155,9 +155,9 @@ C. Developer can vote the answer. A developer can't give the answer of his own c
 
 [Token Incentive] - Yes
 
-**API**: post the vote for that answer - bool vote(answerId, choice)
+  **API**: post the vote for that answer - bool vote(answerId, choice)
 
-**Flow**: UI->Service->MySQL (Table of Vote)
+  **Flow**: UI->Service->MySQL (Table of Vote)
 
 
 ## (13) Hottest Job posting and challenge
