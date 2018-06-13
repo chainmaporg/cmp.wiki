@@ -136,15 +136,17 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 
 ## (12) Community users vote the answer of the posted challenge
 
-A. When developer goes to the challenge board, he can see the challenges. 
+A. When developer goes to the challenge board, he can see the challenges sorted by the datetime
 
-**API**: Get all challenges and return a list of challenge objects- [] getChallenges(void) 
+**API**: Get all challenges and return a sorted list of challenge objects- [] getChallenges(void) 
 
-**Flow**: UI->Service->MySQL
+**Flow**: UI->Service->MySQL (Table of challenge)
 
-B. If he clicks on that specific challanges he will be redirected to the challenge details pages where he can also see the answers what other developers already given. There will be two button, 'Like', 'Dislike'. 
+B. If he clicks on that specific challenges he will be redirected to the challenge details pages with multiple answers available to see. And for any answer, there will be two button, 'Like', 'Dislike'. Use one simple window is fine so the person can see all in one window.
 
-`API: Get all challenges and return a list of challenge objects- [] getChallenges(void) `
+**API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
+
+**Flow**: UI->Service->MySQL (Table of Answer)
 
 C. Developer can vote the answer. A developer can't give the answer of his own challenge and also can not vote of his own challenge.
 
@@ -152,6 +154,11 @@ C. Developer can vote the answer. A developer can't give the answer of his own c
 [after-screen] - Challenge Page
 
 [Token Incentive] - Yes
+
+**API**: post the vote for that answer - bool vote(answerId, choice)
+
+**Flow**: UI->Service->MySQL (Table of Vote)
+
 
 ## (13) Hottest Job posting and challenge
 
