@@ -120,6 +120,7 @@ We should be able show a report with top ranked employer and developer(at GMT 00
 [Token Incentive] - Yes (for top 5% developers/employers)
 
 **API**: getRankedDevelopers within the scope of the category- [] getRankedDevelopers(category) 
+
 **API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
 
 ## (9) Employer un-post a job
@@ -211,6 +212,7 @@ We should be able show a report with top ranked job posting and developer(at GMT
 
 
 **API**: getHottestJobs sorted by hotness - [] getHottestJobs() 
+
 **API**: getHottestChallenges sorted by hotness - [] getHottestChallenges() 
 
 
