@@ -32,6 +32,8 @@ User Signup form fields:
 
 Now if user submits the forms, Then based on user's input data, User account will be created. If user checks the first check box then a company account will also be created.
 
+  **API**: Signup the user object - bool signUp(user) 
+
 [pre-screen] - Home page
 [Post-screen] - The profile page
 
@@ -53,6 +55,8 @@ After pressing the submit button Job will be saved in database and posted to the
 
 [Token Incentive] - None
 
+**API**: Post the job object - bool postJob(job) 
+
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
 
@@ -60,6 +64,8 @@ Now if any other developer goes to the job board he can see the list of jobs (so
 [after-screen] - same
 
 [Token Incentive] - None
+
+**API**: get all jobs which is available for the user - bool getJobsSortedByDates(accountId) 
 
 ## (4) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
@@ -69,6 +75,9 @@ To do that, Employer will go that job posting, and there will be developer list,
 [after-screen] - profile page
 [Token Incentive] - Yes
 
+**API**: get all jobs which is available for the user - bool assignJob(accountId, jobId) 
+
+
 ## (5) Job Start
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
 
@@ -76,6 +85,9 @@ Now the developer will get a notification based on that action where the develop
 [after-screen] - profile page
 
 [Token Incentive] - Yes
+
+**API**: startJob - bool startJob(accountId, jobId) 
+
 
 ## (6) Job end (optional flow)
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
@@ -85,6 +97,8 @@ Developer will complete the project and send that to the employer internally and
 
 [Token Incentive] - Yes
 
+**API**: completeJob - bool completeJob(accountId, jobId) 
+
 ## (7) Developer Profile 
 
 The developer should be able to see his profile in his profile page and see Jobs in the Job boards and when he find one job interested and he shall save to his favorites for his late usage or follow up.
@@ -93,6 +107,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 [after-screen] - Profile
 
 [Token Incentive] - None
+**API**: getProfile - user getProfile(accountId) 
 
 
 ## (8) Top ranked developers, employer report
@@ -104,6 +119,9 @@ We should be able show a report with top ranked employer and developer(at GMT 00
 
 [Token Incentive] - Yes (for top 5% developers/employers)
 
+**API**: getRankedDevelopers within the scope of the category- [] getRankedDevelopers(category) 
+**API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
+
 ## (9) Employer un-post a job
 
 The job is not available.
@@ -112,6 +130,8 @@ The job is not available.
 [after-screen] - Profile
 
 [Token Incentive] - None
+
+**API**: unPostJob for the existing job which means the job is not available- [] unPostJob(accountId, jobId) 
 
 
 
@@ -127,6 +147,8 @@ When developer goes to the question board, there will be button 'Post a Challeng
 
 [Token Incentive] - None
 
+**API**: Post the job- bool postChallenge(accountId, challenge) 
+
 
 ## (11) Any user answer the posted challenge
 
@@ -138,6 +160,8 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 [after-screen] - Challenge Page
 
 [Token Incentive] - Yes
+**API**: Answer the challenge - bool answerChallenge(accountId, challengeId, answer) 
+
 
 ## (12) Community users vote the answer of the posted challenge
 
@@ -185,6 +209,9 @@ We should be able show a report with top ranked job posting and developer(at GMT
 
 [Token Incentive] - Yes
 
+
+**API**: getHottestJobs sorted by hotness - [] getHottestJobs() 
+**API**: getHottestChallenges sorted by hotness - [] getHottestChallenges() 
 
 
 ## Reference Sites:
