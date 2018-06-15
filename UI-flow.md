@@ -193,9 +193,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 ## (11) Any user answer the posted challenge
 
-These challenges should related with the current hot blockchain skill related. So we shall have a picklist for a category for the selection of the category (limit to 7-8 well divided developer skill categories)
-
-When developer goes to the challenge board, he can see the challenge. And if he wants to answer any of these challenges, he will go to the challenge details page. There will be a "Answer" button through which developer can answer the question.
+[Working link](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
 
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
