@@ -3,6 +3,12 @@ Feature 10/Feature 11
 **General Feature**
 
 * Category of the question
+* * Public Chain Infrastructure, consensus
+* * Smart Contract
+* * dApp Backend
+* * dApp Frontend
+* * IPFS, Storage or Network
+* * Industry Use Cases
 
 
 **Feature 10**
