@@ -4,9 +4,8 @@
 * For each window, there are active transactions we care, we only generate rewarded tokens by smart contract
 * Total tokens is 100 millions, called CMAP
 * Each account has one wallet
-* CMAP token can be used in our system to buy training materials for free or event ticket for free
-
-* CMAP token can be exchanged with other popular tokens such as ETH (put on exchange) - future plan
+* Tokens shall be ranked as the most contributions to the community overall and also in the developer sectors
+(diamond, gold, silver, bronze)
 
 ## (1) Employer or User Sign up form
 
