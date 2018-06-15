@@ -39,7 +39,7 @@ Now if user submits the forms, Then based on user's input data, User account wil
 
 [Token Incentive] - None
 
-#### smart contract
+#### Smart Contract
 
 No action.
 
@@ -51,7 +51,7 @@ After sign up, user will login to his system. If user wants to post a job, then 
 3. Job qualifications
 4. Job length
 5. A checkbox to decide whether this job required any reviewer or not.
-6. *summary: the short version of description.
+6. Job summary: the short version of description.
 
 After pressing the submit button Job will be saved in database and posted to the job board. After that, the view shall be switched to job board view with the latest post details (like what developer would see).
 
@@ -71,7 +71,7 @@ Use IPFS to store the data and record the hash of the data in blockchain maybe.
 #### Smart Contract
 
 * Name: PostJob
-* Parameters: (Job_id, 6, 2, 3, 4, user_info)
+* Parameters: (jobId, 6, 2, 3, 4)
 * Return: Null
 
 ## (3) Job Board
@@ -89,22 +89,22 @@ Now if any other developer goes to the job board he can see the list of jobs (so
 We provide a function to query job information from JobId. 
 
 * name: GetJobInfo
-* Parameters: JobId
-* Return: JobInfo
+* Parameters: jobId
+* Return: jobInfo
 
 
 
-## (4.0) Job Apply
+## (4) Job Apply
 
-Todo.
+If a developer desire to complete a posted job, he can apply this job. Developer will press the 'Apply' botton to send an application request.
 
 #### Smart Contract
 
 - name: ApplyJob
-- Parameters: JobId, Userid
+- Parameters: jobId
 - Return:Null
 
-## (4) Employer assign a job
+## (5) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
 To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Assign a Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
 
@@ -117,11 +117,11 @@ To do that, Employer will go that job posting, and there will be developer list,
 #### Smart Contract
 
 * name:AssignJob
-* parameters: JobId, pubkey or UserId, DeveloperId
+* parameters: jobId, pubKey
 * Return: Null
 
 
-## (5) Job Start
+## (6) Job Start
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
 
 [pre-screen] - profile page
@@ -134,11 +134,11 @@ Now the developer will get a notification based on that action where the develop
 #### Smart Contract
 
 * name:StartJob
-* parameters: JobId, UserId
+* parameters: jobId
 * Return: Null
 
 
-## (6) Job end (optional flow)
+## (7) Job end (optional flow)
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
 
 [pre-screen] - profile page
@@ -151,20 +151,20 @@ Developer will complete the project and send that to the employer internally and
 #### Smart Contract
 
 - name:SubmitJob
-- parameters: JobId, UserId
+- parameters: jobId, accountId
 - Return: Null
 
-## (6.1) Job accept 
+## (8) Job Accept 
 
-Todo.
+After the developer completes a job and submits it, employer can evaluate the submition. If  everything is fine, employer should press the 'Accept' button and accept the job to finish the lifecycle of a job.
 
 #### Smart Contract
 
 - name:AcceptJob
-- parameters: JobId
+- parameters: jobId
 - Return: Null
 
-## (7) Developer Profile 
+## (9) Developer Profile 
 
 The developer should be able to see his profile in his profile page and see Jobs in the Job boards and when he find one job interested and he shall save to his favorites for his late usage or follow up.
 
@@ -175,7 +175,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 **API**: getProfile - user getProfile(accountId) 
 
 
-## (8) Top ranked developers, employer report
+## (10) Top ranked developers, employer report
 
 We should be able show a report with top ranked employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
@@ -188,7 +188,7 @@ We should be able show a report with top ranked employer and developer(at GMT 00
 
 **API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
 
-## (9) Employer un-post a job
+## (11) Employer un-post a job
 
 The job is not available.
 
@@ -202,12 +202,12 @@ The job is not available.
 #### Smart Contract
 
 - name:UnpostJob
-- parameters: JobId
+- parameters: jobId
 - Return: Null
 
 
 
-## (10) User posts a Challenge
+## (12) User posts a Challenge
 
 When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge page with:
 
@@ -220,9 +220,13 @@ When developer goes to the question board, there will be button 'Post a Challeng
 [Token Incentive] - None
 
 **API**: Post the job- bool postChallenge(accountId, challenge) 
+#### Smart Contract
 
+- name: PostChallenge
+- parameters: challengeId,1,2
+- return: null
 
-## (11) Any user answer the posted challenge
+## (13) Any user answer the posted challenge
 
 These challenges should related with the current hot blockchain skill related. So we shall have a picklist for a category for the selection of the category (limit to 7-8 well divided developer skill categories)
 
@@ -234,8 +238,14 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 [Token Incentive] - Yes
 **API**: Answer the challenge - bool answerChallenge(accountId, challengeId, answer) 
 
+	The DB should generate an answerId for every answer.
 
-## (12) Community users vote the answer of the posted challenge
+####Smart Contract
+- name: AnswerChallenge
+- parameters:challengeId,answer, answerId
+- return: null  
+
+## (14) Community users vote the answer of the posted challenge
 
 A. When developer goes to the challenge board, he can see the challenges sorted by the datetime
 
@@ -243,14 +253,27 @@ A. When developer goes to the challenge board, he can see the challenges sorted 
 
   **Flow**: UI->Service->MySQL (Table of challenge)
 
+####Smart Contract
+- name: GetChallenge
+- parameters: challengeId
+- return: challengeInfo
+
 B. If he clicks on that specific challenges he will be redirected to the challenge details pages with multiple answers available to see. And for any answer, there will be two button, 'Like', 'Dislike'. Use one simple window is fine so the person can see all in one window.
+
+#### Smart Contract
+- name: VoteAnswer
+- parameters: answerId,result(like:1,dislike:-1)
+- return: null
 
 Note: A developer can give the answer of his own challenge but wait for for next day and also can not vote of his own challenge.
 
   **API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
 
   **Flow**: UI->Service->MySQL (Table of Answer)
-
+####Smart Contract
+- name: GetAnswer
+- parameters: answerId
+- Return: answerInfo
 
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
@@ -262,17 +285,20 @@ Note: A developer can give the answer of his own challenge but wait for for next
   **Flow**: UI->Service->MySQL (Table of Vote)
 
 
-## (13) After voting window pass, we reward the best answer with most positive votes ([likes]-[dislikes]) and popular votes.
+## (15) After voting window pass, we reward the best answer with most positive votes ([likes]-[dislikes]) and popular votes.
 
 [Token Incentive] - Rewarded entities (the user posting the popular answer and the voters with popular answer)
 
   **API**: bool rewardAnswer(accountId, txId);bool rewardVoter(accountId,txId)
 
   **Flow**: Backend trigger during the reward time.
+#### Smart Contract
+- name: RewardAnswer
+- parameter: answerId
+- return: null
 
 
-
-## (14) Hottest Job posting and challenge
+## (16) Hottest Job posting and challenge
 
 We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
