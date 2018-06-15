@@ -39,6 +39,10 @@ Now if user submits the forms, Then based on user's input data, User account wil
 
 [Token Incentive] - None
 
+#### Smart Contract
+
+No action.
+
 ## (2) Job Posting form
 After sign up, user will login to his system. If user wants to post a job, then he will click the button 'Post a job'. Then a form will appear, where he will be needed to fill up the following fields to post a job.
 
@@ -47,8 +51,11 @@ After sign up, user will login to his system. If user wants to post a job, then 
 3. Job qualifications
 4. Job length
 5. A checkbox to decide whether this job required any reviewer or not.
+6. Job summary: the short version of description.
 
 After pressing the submit button Job will be saved in database and posted to the job board. After that, the view shall be switched to job board view with the latest post details (like what developer would see).
+
+	The database should generate a job id for every posted job.
 
 [pre-screen] - The menu with "post job" option
 [Post-screen] - Job board
@@ -56,6 +63,16 @@ After pressing the submit button Job will be saved in database and posted to the
 [Token Incentive] - None
 
 **API**: Post the job object - bool postJob(job) 
+
+##### Suggestions
+
+Use IPFS to store the data and record the hash of the data in blockchain maybe.
+
+#### Smart Contract
+
+* Name: PostJob
+* Parameters: (jobId, 6, 2, 3, 4)
+* Return: Null
 
 ## (3) Job Board
 Now if any other developer goes to the job board he can see the list of jobs (sortable by fields). And from that job posting, developer will try to contact with the employer to get the job. 
@@ -67,7 +84,27 @@ Now if any other developer goes to the job board he can see the list of jobs (so
 
 **API**: get all jobs which is available for the user - bool getJobsSortedByDates(accountId) 
 
-## (4) Employer assign a job
+#### Smart Contract
+
+We provide a function to query job information from JobId. 
+
+* name: GetJobInfo
+* Parameters: jobId
+* Return: jobInfo
+
+
+
+## (4) Job Apply
+
+If a developer desire to complete a posted job, he can apply this job. Developer will press the 'Apply' botton to send an application request.
+
+#### Smart Contract
+
+- name: ApplyJob
+- Parameters: jobId
+- Return:Null
+
+## (5) Employer assign a job
 Based on their internal communication, Employer will award the job to a developer. 
 To do that, Employer will go that job posting, and there will be developer list, from where he will select a developer and press the 'Assign a Job'. Then in the system, a job history will be created and job status will be changed to ' Employer assign a job'.
 
@@ -77,8 +114,14 @@ To do that, Employer will go that job posting, and there will be developer list,
 
 **API**: get all jobs which is available for the user - bool assignJob(accountId, jobId) 
 
+#### Smart Contract
 
-## (5) Job Start
+* name:AssignJob
+* parameters: jobId, pubKey
+* Return: Null
+
+
+## (6) Job Start
 Now the developer will get a notification based on that action where the developer need to accept the job offer. If he press the 'Accept button' then the job status will be changed to "Developer Starts job". That time a button will be visible to the developer which is 'End Task'
 
 [pre-screen] - profile page
@@ -88,8 +131,14 @@ Now the developer will get a notification based on that action where the develop
 
 **API**: startJob - bool startJob(accountId, jobId) 
 
+#### Smart Contract
 
-## (6) Job end (optional flow)
+* name:StartJob
+* parameters: jobId
+* Return: Null
+
+
+## (7) Job end (optional flow)
 Developer will complete the project and send that to the employer internally and press the button 'End Task' in the system. Then the job status will be changed to "Developer Stops Job"
 
 [pre-screen] - profile page
@@ -99,7 +148,23 @@ Developer will complete the project and send that to the employer internally and
 
 **API**: completeJob - bool completeJob(accountId, jobId) 
 
-## (7) Developer Profile 
+#### Smart Contract
+
+- name:SubmitJob
+- parameters: jobId, accountId
+- Return: Null
+
+## (8) Job Accept 
+
+After the developer completes a job and submits it, employer can evaluate the submition. If  everything is fine, employer should press the 'Accept' button and accept the job to finish the lifecycle of a job.
+
+#### Smart Contract
+
+- name:AcceptJob
+- parameters: jobId
+- Return: Null
+
+## (9) Developer Profile 
 
 The developer should be able to see his profile in his profile page and see Jobs in the Job boards and when he find one job interested and he shall save to his favorites for his late usage or follow up.
 
@@ -108,31 +173,6 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 [Token Incentive] - None
 **API**: getProfile - user getProfile(accountId) 
-
-
-## (8) Top ranked developers, employer report
-
-We should be able show a report with top ranked employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
-
-[pre-screen] - menu items called "ranking"
-[after-screen] - ranking page
-
-[Token Incentive] - Yes (for top 5% developers/employers)
-
-**API**: getRankedDevelopers within the scope of the category- [] getRankedDevelopers(category) 
-
-**API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
-
-## (9) Employer un-post a job
-
-The job is not available.
-
-[pre-screen] - Profile
-[after-screen] - Profile
-
-[Token Incentive] - None
-
-**API**: unPostJob for the existing job which means the job is not available- [] unPostJob(accountId, jobId) 
 
 
 
@@ -149,7 +189,11 @@ When developer goes to the question board, there will be button 'Post a Challeng
 [Token Incentive] - None
 
 **API**: Post the job- bool postChallenge(accountId, challenge) 
+#### Smart Contract
 
+- name: PostChallenge
+- parameters: challengeId,1,2
+- return: null
 
 ## (11) Any user answer the posted challenge
 
@@ -163,6 +207,12 @@ When developer goes to the challenge board, he can see the challenge. And if he 
 [Token Incentive] - Yes
 **API**: Answer the challenge - bool answerChallenge(accountId, challengeId, answer) 
 
+	The DB should generate an answerId for every answer.
+
+####Smart Contract
+- name: AnswerChallenge
+- parameters:challengeId,answer, answerId
+- return: null  
 
 ## (12) Community users vote the answer of the posted challenge
 
@@ -172,14 +222,27 @@ A. When developer goes to the challenge board, he can see the challenges sorted 
 
   **Flow**: UI->Service->MySQL (Table of challenge)
 
+####Smart Contract
+- name: GetChallenge
+- parameters: challengeId
+- return: challengeInfo
+
 B. If he clicks on that specific challenges he will be redirected to the challenge details pages with multiple answers available to see. And for any answer, there will be two button, 'Like', 'Dislike'. Use one simple window is fine so the person can see all in one window.
+
+#### Smart Contract
+- name: VoteAnswer
+- parameters: answerId,result(like:1,dislike:-1)
+- return: null
 
 Note: A developer can give the answer of his own challenge but wait for for next day and also can not vote of his own challenge.
 
   **API**: Get all sorted answers (by datetime) for the challenges- [] getAnswer(challengeId)
 
   **Flow**: UI->Service->MySQL (Table of Answer)
-
+####Smart Contract
+- name: GetAnswer
+- parameters: answerId
+- Return: answerInfo
 
 [pre-screen] - Challenge Page
 [after-screen] - Challenge Page
@@ -190,18 +253,52 @@ Note: A developer can give the answer of his own challenge but wait for for next
 
   **Flow**: UI->Service->MySQL (Table of Vote)
 
+## (13) Top ranked developers, employer report
 
-## (13) After voting window pass, we reward the best answer with most positive votes ([likes]-[dislikes]) and popular votes.
+We should be able show a report with top ranked employer and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
+
+[pre-screen] - menu items called "ranking"
+[after-screen] - ranking page
+
+[Token Incentive] - Yes (for top 5% developers/employers)
+
+**API**: getRankedDevelopers within the scope of the category- [] getRankedDevelopers(category) 
+
+**API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
+
+## (14) Employer un-post a job
+
+The job is not available.
+
+[pre-screen] - Profile
+[after-screen] - Profile
+
+[Token Incentive] - None
+
+**API**: unPostJob for the existing job which means the job is not available- [] unPostJob(accountId, jobId) 
+
+#### Smart Contract
+
+- name:UnpostJob
+- parameters: jobId
+- Return: Null
+
+
+
+## (15) After voting window pass, we reward the best answer with most positive votes ([likes]-[dislikes]) and popular votes.
 
 [Token Incentive] - Rewarded entities (the user posting the popular answer and the voters with popular answer)
 
   **API**: bool rewardAnswer(accountId, txId);bool rewardVoter(accountId,txId)
 
   **Flow**: Backend trigger during the reward time.
+#### Smart Contract
+- name: RewardAnswer
+- parameter: answerId
+- return: null
 
 
-
-## (14) Hottest Job posting and challenge
+## (16) Hottest Job posting and challenge
 
 We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
 
