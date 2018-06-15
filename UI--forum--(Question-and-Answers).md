@@ -4,7 +4,7 @@ Feature 10/Feature 11
 **General Feature**
 
 * Theme
-  Like this: https://qaengine.enginethemes.com/
+  Like first one: //athemes.com/collections/best-question-answer-wordpress-themes/
 
 * Category of the question
   1. Public Chain Infrastructure, consensus
