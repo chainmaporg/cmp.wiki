@@ -1,5 +1,5 @@
 ## UI Sub Feature Flow Details ##
-(This page listed all initial ideas, then we need to move details to sub feature details page when do it)
+(This page listed all initial ideas, the sub feature links below holds refined details when we work on the feature)
 
 * [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
 
