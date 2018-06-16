@@ -1,3 +1,6 @@
+##UI Feature Flow Details##
+* [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
+
 ## (0) Token incentive in general
 * Any positive effects should be rewarded
 * Fixed time windows - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
