@@ -203,7 +203,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 	The DB should generate an answerId for every answer.
 
-####Smart Contract
+#### Smart Contract
 - name: AnswerChallenge
 - parameters:challengeId,answer, answerId
 - return: null  
