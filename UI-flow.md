@@ -1,4 +1,4 @@
-## UI Feature Flow Details ##
+## UI Sub Feature Flow Details ##
 * [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
 
 ## (0) Token incentive in general
