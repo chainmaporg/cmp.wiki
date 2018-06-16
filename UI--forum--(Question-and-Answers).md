@@ -47,7 +47,7 @@ Feature 10/Feature 11
   11. All questions and answers need sign-on
 
  
-**Feature 10 - Post Challenge **
+**Feature 10 - Post Challenge**
 
 When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge page with the information defined in "challenge" segment described above.
 
