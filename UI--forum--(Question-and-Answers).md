@@ -52,7 +52,7 @@ Feature 10/Feature 11
 When developer goes to the question board, there will be button 'Post a Challenge'. That button will redirect the user to the Challenge page with the information defined in "challenge" segment described above.
 
 
-**Feature 11**
+**Feature 11- Answer the Challenge** 
 
 These challenges should related with the current hot blockchain skill related. So we shall have a picklist for a category for the selection of the category (e.g. public chain infrastructure), see above.
 
