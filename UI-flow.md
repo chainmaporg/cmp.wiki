@@ -193,7 +193,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 #### Smart Contract
 
 - name: PostChallenge
-- parameters: challengeId,1,2
+- parameters: [TBD] -- (the token incentive is based on category and difficulty level of smart contract)
 - return: null
 
 ## (11) Any user answer the posted challenge
@@ -210,7 +210,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 #### Smart Contract
 - name: AnswerChallenge
-- parameters:challengeId,answer, answerId
+- parameters:[TBD] -- (the token incentive is based on category and difficulty level and also the votes)
 - return: null  
 
 ## (12) Community users vote the answer of the posted challenge
