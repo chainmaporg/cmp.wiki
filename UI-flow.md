@@ -189,11 +189,16 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 [Token Incentive] - None
 
-**API**: Post the job- bool postChallenge(accountId, challenge) 
+**API**: Post the job- bool postChallenge(accountId, challenge, challegeLevel, challegeType) 
+
+	The DB should generate a challenge id for every challenge.
+	The level of difficulty should be set by challenge poster?
+	The category of challenge is set by challenge poster?
+
 #### Smart Contract
 
 - name: PostChallenge
-- parameters: [TBD] -- (the token incentive is based on category and difficulty level of smart contract)
+- parameters: challengeId,  challengeLevel,  challenge
 - return: null
 
 ## (11) Any user answer the posted challenge
@@ -210,7 +215,13 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 #### Smart Contract
 - name: AnswerChallenge
-- parameters:[TBD] -- (the token incentive is based on category and difficulty level and also the votes)
+- parameters:challengeId, answerId, answer
+
+
+	The token incentive is based on category and difficulty level and also the votes.
+	So the reward will been set after the votes finished or some points triggered?
+
+
 - return: null  
 
 ## (12) Community users vote the answer of the posted challenge
