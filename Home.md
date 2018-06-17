@@ -7,3 +7,5 @@ Welcome to the cmp wiki!
 [UI flow](https://github.com/chainmaporg/cmp/wiki/UI-flow)
 
 [Project Plan](https://github.com/chainmaporg/chainmap/wiki/Project-001----ChainDev-Market-Place)
+
+[Operation](https://github.com/chainmaporg/cmp/wiki/Operation)
