@@ -6,9 +6,9 @@
 # 6/16
 
 ## [gzhao]
-* (1) What doing now -- Set up DB schema of Challenge/Answer and finish USE case design: https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers)
-* (2) What plan to do -- Setup the deployment env in 107.181.170.169 for Node.js etc. for CMP integration env (from master)
-* (3) What help needed  -- Need people's input on the work interested to take and how much time can be expected
+* What doing now -- Set up DB schema of Challenge/Answer and finish USE case design: https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers)
+* What plan to do -- Setup the deployment env in 107.181.170.169 for Node.js etc. for CMP integration env (from master)
+* What help needed  -- Need people's input on the work interested to take and how much time can be expected
 
 ## [lowhash]
 can’t make a call today. looking for a task and need some help with understanding the details of CMP idea.
@@ -17,9 +17,9 @@ can’t make a call today. looking for a task and need some help with understand
 1. Doing job descriptions, 2. Planning for the call, 3. How do I do a slack call?--> question solved thanks.
 
 ## [the.dhrubo]
-* 1. What doing now -- integrating the UI design to the nodeJs
-* 2. What plan to do : Continue working in the step 10
-* 3. what help needed : Currently not sure. If can't finish the integration, then I might need technical help. But I am hopeful to do it myself
+* What doing now -- integrating the UI design to the nodeJs
+* What plan to do : Continue working in the step 10
+* what help needed : Currently not sure. If can't finish the integration, then I might need technical help. But I am hopeful to do it myself
 
 
 ## [Carlos]
