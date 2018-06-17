@@ -1,9 +1,7 @@
-[============================CMP Daily 6:00 pm sync   ==================================]
-[Project plan:            ===https://github.com/chainmaporg/cmp/wiki                    ]
-[Team Members to update:  ===gezhao/lowhash/S.B./the.dhrubo/Carlos/Lianran/LiYue/Xingfei]
-[Format : (1) What doing now (2) What plan to do (3) What help needed                   ]
-[===================================We shall win========================================]
-
+* CMP Daily 6:00 pm sync
+* Project plan:            https://github.com/chainmaporg/cmp/wiki                    
+* Team Members to update:  gezhao/lowhash/S.B./the.dhrubo/Carlos/Lianran/LiYue/Xingfei
+* Format : (1) What doing now (2) What plan to do (3) What help needed                   
 
 # 6/16
 
