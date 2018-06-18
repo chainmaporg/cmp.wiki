@@ -3,8 +3,6 @@ Feature 10/Feature 11
 
 **General Feature**
 
-* Theme
-  Like first one: https//athemes.com/collections/best-question-answer-wordpress-themes/
 
 * Reward
   1. 1 kodo is the basic reward unit, kodo and token has a fixed ratio of mapping (e.g. 100 kodo -> 1 token)
