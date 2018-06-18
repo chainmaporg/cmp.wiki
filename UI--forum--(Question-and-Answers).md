@@ -7,7 +7,9 @@ Feature 10/Feature 11
   Like first one: https//athemes.com/collections/best-question-answer-wordpress-themes/
 
 * Reward
-  1. 1 kodo for one answer reward unit
+  1. 1 kodo is the basic reward unit, kodo and token has a fixed ratio of mapping (e.g. 100 kodo -> 1 token)
+  2. Only challenge post and answer get reward, votes decided the winnner
+  3. The reward time is triggered by the challenge poster accepts the challenge
 
 * Category of the question
   1. Public Chain Infrastructure, consensus
@@ -19,10 +21,16 @@ Feature 10/Feature 11
 
 * Level of the challenge
 
-  1. Diamond (need >2 hrs) - get 20 tokens
-  2. Gold (need >30 mins)  - get 10 tokens
-  3. Silver (need >5 mins) - get 3 tokens
-  4. Brozen (<5 mins) - get 1 token
+  1. Diamond (need >2 hrs) - get 20 kodos
+  2. Gold (need >30 mins)  - get 10 kodos
+  3. Silver (need >5 mins) - get 3 kodos
+  4. Brozen (<5 mins) - get 1 kodos
+
+* Time estimation of the challenge
+
+  1. Long - more than 2 hours
+  2. Medium - 5 minutes to 2 hours
+  3. Short - less than 5 minutes
 
 * Challenge
 
@@ -30,7 +38,8 @@ Feature 10/Feature 11
   2. The challenge should belong to a predefined category (see above)
   3. The challenge should have level of difficulties
   4. To keep it simple, all votes can be seen, and voter shall not get rewarded.
-
+  5. The challenge can be rewarded only by the challenge poster close the issue
+  
 
 * Answer
   0. voteId (using the common chainmap unique ID mechanism)
