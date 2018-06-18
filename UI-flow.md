@@ -4,13 +4,12 @@
 * [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
 
 ## (0) Token incentive in general
-* Any positive effects should be rewarded
-* Fixed time windows - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens
-* For each window, there are active transactions we care, we only generate rewarded tokens by smart contract
 * Total tokens is 100 millions, called CMAP
 * Each account has one wallet
-* Tokens shall be ranked as the most contributions to the community overall and also in the developer sectors
-(diamond, gold, silver, bronze)
+* 1 kodo is the basic reward unit
+* kodo and token has a fixed ratio of mapping during a reward window (e.g. 100 kodo -> 1 token for the first session)
+* reward trigger - only challenge post and answer get reward which is triggered by the challenge poster accepts the challenge
+* Token distribution window - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens and the kodo-to-token mapping is decided at the window end
 
 ## (1) Employer or User Sign up form
 
