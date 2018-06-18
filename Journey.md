@@ -30,3 +30,26 @@ Working on market research to identify key features developers would like to see
 ## [Xingfei]
 
 # 6/17
+
+[Carlos]
+Carlos [6:01 PM]
+Daily sync update:
+Current survey results show top three features:
+1. Full time and part time jobs (62 votes)
+2. Blockchain dev related questions (54 votes)
+3. Training material (40 votes)
+Currently have 40 participates for initial developers. Working on compiling job list for second research project. No help needed at the moment! But exciting results!
+
+[lowhass]
+my update. working on the article extraction util pr comments. had a chat with @gezhao about the next tasks. no help needed so far.
+
+[Anran]
+1. The doc about smart contract.
+2. How to set up the private blockchain network or use the test network
+
+[the.dhrubo]
+1. Created the form of challenge posting, saved the information to DB 2. Continue working on Question Board.
+
+[George]
+1. Connect with team - a super team! And we have finalized the token incentive plan for feature 10-11 with Beijing team!
+2. Investor summary - very positive. Shall finalize white paper
