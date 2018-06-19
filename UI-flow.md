@@ -235,7 +235,7 @@ A. When developer goes to the challenge board, he can see the challenges sorted 
 
   **Flow**: UI->Service->MySQL (Table of challenge)
 
-####Smart Contract
+#### Smart Contract
 - name: GetChallenge
 - parameters: challengeId
 - return: challengeInfo
