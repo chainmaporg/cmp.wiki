@@ -144,18 +144,6 @@ We should be able show a report with top ranked developer(at GMT 00:00 time each
 
 **API**: getRankedDevelopers within the scope of the category- [] getRankedDevelopers(category) 
 
-**API**: getRankedEmployers within the scope of the category- [] getRankedEmployers(category) 
-
-## (16) Hottest challenge
-
-We should be able show a report with top ranked job posting and developer(at GMT 00:00 time each day). We highlight the trend of the ranking (daily).
-
-[pre-screen] - Job ranking Page
-[after-screen] - Job ranking Page
-
-[Token Incentive] - Yes
-
-**API**: getHottestChallenges sorted by hotness - [] getHottestChallenges() 
 
 
 ## Reference Sites:
