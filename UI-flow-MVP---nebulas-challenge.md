@@ -9,7 +9,7 @@
 * 1 kodo is the basic reward unit
 * kodo and token has a fixed ratio of mapping during a reward window (e.g. 100 kodo -> 1 token for the first session)
 * reward trigger - only challenge post and answer get reward which is triggered by the challenge poster accepts the challenge
-* Token distribution window - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens and the kodo-to-token mapping is decided at the window end
+* Token distribution window - depends on blockchain settings (e.g. 10 mins, shall have fixed tokens to be issued) have community pool tokens and the kodo-to-token mapping is decided at the time when token distribution window start
 
 ## (1) Employer or User Sign up form
 
