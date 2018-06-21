@@ -10,12 +10,13 @@ Feature 10/Feature 11
   3. The reward time is triggered by the challenge poster accepts the challenge
 
 * Category of the question
-  1. Public Chain Infrastructure, consensus
-  2. Smart Contract
-  3. dApp Backend
-  4. dApp Frontend
-  5. IPFS/Storage/Network
-  6. Industry Use Cases
+  1. Public Chain Infrastructure/smart contract
+  2. dApp Backend
+  3. dApp Frontend
+  4. IPFS/Storage/Network
+  5. Exchange
+  6. Enterprise Blockchain
+
 
 * Level of the challenge
 
