@@ -157,7 +157,7 @@ Developer will complete the project and send that to the employer internally and
 #### Smart Contract
 
 - name:SubmitJob
-- parameters: jobId, accountId
+- parameters: jobId
 - Return: Null
 
 ## (8) Job Accept 
