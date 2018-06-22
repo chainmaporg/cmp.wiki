@@ -4,7 +4,7 @@
 * [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
 
 ## (0) Token incentive in general
-* Total tokens is 100 millions, called CMAP
+* Total tokens is 2 billions, called CMP
 * Each account has one wallet
 * 1 kodo is the basic reward unit
 * kodo and token has a fixed ratio of mapping during a reward window (e.g. 100 kodo -> 1 token for the first session)
