@@ -7,4 +7,4 @@
 
 ## Milestone 1 - Clean the web space
 1. Delete all unnecessary stuff
-2. Make signup and login works
+2. Make the looking and feel same.
