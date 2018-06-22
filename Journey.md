@@ -6,5 +6,13 @@
 # MM (Mini Milestones)
 
 ## Milestone 1 (mm1) - Clean the web space
-1. Delete all unnecessary stuff
-2. Make the looking and feel same.
+0. Bought the new UI theme - George, DONE
+1. Delete all unnecessary stuff and change the style - Saha
+2. Make the looking and feel same (new bought theme) - Saha
+3. Development guideline - George, DONE
+
+## Milestone 2 (mm2) - Login page
+1. Login design - George 
+2. Login implementation - George 
+3. Login UI merging and deployment - George
+
