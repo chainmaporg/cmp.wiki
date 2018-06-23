@@ -1,7 +1,20 @@
 ## UI Sub Feature Flow Details ##
 (This page listed all initial ideas, the sub feature links below holds refined details when we work on the feature)
 
+* [SmartContract](https://github.com/lianran/ChainMap_SmartContract)
 * [Challenge and Answer](https://github.com/chainmaporg/cmp/wiki/UI--forum--(Question-and-Answers))
+
+No       Description                        UITrigger       BackendAPI      Database   SmartContract
+1.       Account- User Register
+2.       Account- Sign on
+3.       Challenge -post
+4.       Challenge -Answer
+5.       Challenge - Vote
+6.       Challenge - Accept
+7.       View - View all questions
+8.       View - View all answers
+9.       View - View all users
+
 
 ## (0) Token incentive in general
 * Total tokens is 2 billions, called CMP
