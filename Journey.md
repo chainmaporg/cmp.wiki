@@ -4,7 +4,7 @@ http://107.181.170.169:3000/
 
 ### Account/SmartContract:
 * 1.1- Handle the account creation for all valid users and ChainMap - George/Lowhash
-* 1.2- Integration on Smart Contract transactions to record data - Lowhash(know-how)/George(imp)
+* 1.2- Integration on Smart Contract transactions to record data - Lowhash(know-how on API)/George(imp in Node.js)
 * 1.3- TestNet testing - Anran/LiYue
 * 1.4- Deploy to mainnet - Anran/LiYue
 
