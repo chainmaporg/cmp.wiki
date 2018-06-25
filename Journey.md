@@ -3,30 +3,33 @@ http://107.181.170.169:3000/
 ## What left for a Nebulas Challenge Win
 
 ### Account/SmartContract:
-* 1.1- Handle the account creation for all valid users and ChainMap
-* 1.2- Integration on Smart Contract transactions to record data
-* 1.3- TestNet testing
-* 1.4- Deploy to mainnet
+* 1.1- Handle the account creation for all valid users and ChainMap - George/Lowhash
+* 1.2- Integration on Smart Contract transactions to record data - Lowhash(kmowhow)/George(imp)
+* 1.3- TestNet testing - Anran/LiYue
+* 1.4- Deploy to mainnet - Anran/LiYue
 
 ### UI:
-* 2.1- Cleanup on stuff
-* 2.2- Vote Action
-* 2.3- Add contents
-* 2.4- Ranking and challenge counts.
+* 2.1- Cleanup on stuff - Saha(main logic) /Xingfei(validation)
+* 2.2- Vote Action - Saha/George
+* 2.3- Add contents - Saha/Carlos
+* 2.4- Ranking and challenge counts. - Saha/George
 
 ### Contents:
-* 3.1- Job related category based training materials
-* 3.2- Questions and Answers as seed
-* 3.3- Search Engine (articles etc.)
+* 3.1- Job related category based training materials - Carlos/Xingfei
+* 3.2- Questions and Answers as seed - Carlos/S.B.
+* 3.3- Search Engine (articles etc.) - Xingfei/Carlos
 
 ### Test:
-* 4.1- Function Test
+* 4.1- Function Test - George/All
 
 ### Deployment and production:
-* 5.1- Switch ChainMap
-* 5.2- Promotion to the community
+* 5.1- Switch ChainMap - George
+* 5.2- Promotion to the community - Carlos/S.B.
 
 
 #Decision and Action Items
--
+
+Leads make action items, Target Release Date 6/27, 6PM. chainmap.org
+
+
 
