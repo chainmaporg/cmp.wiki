@@ -12,6 +12,7 @@ http://107.181.170.169:3000/
 * 2.1- Cleanup on stuff
 * 2.2- Vote Action
 * 2.3- Add contents
+* 2.4- Ranking and challenge counts.
 
 ### Contents:
 * 3.1- Job related category based training materials
