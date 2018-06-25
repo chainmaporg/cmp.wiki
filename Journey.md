@@ -3,16 +3,31 @@
 * Team Members to update:  gezhao/lowhash/S.B./the.dhrubo/Carlos/Lianran/LiYue/Xingfei
 * Format : (1) What doing now (2) What plan to do (3) What help needed                   
 
-# MM (Mini Milestones)
 
-## Milestone 1 (mm1) - Clean the web space
-0. Bought the new UI theme - George, DONE
-1. Delete all unnecessary stuff and change the style - Saha
-2. Make the looking and feel same (new bought theme) - Saha
-3. Development guideline - George, DONE
+## What left for a Nebulas Challenge Win
 
-## Milestone 2 (mm2) - Login page
-1. Login design - George 
-2. Login implementation - George 
-3. Login UI merging and deployment - George
+Account/SmartContract:
+1.1- Handle the account creation for all valid users and ChainMap
+1.2- Integration on Smart Contract transactions to record data
+1.3- TestNet testing
+1.4- Deploy to mainnet
+
+UI:
+2.1- Cleanup on stuff
+2.2- Vote Action
+2.3- Add contents
+
+Contents:
+3.1- Job related category based training materials
+3.2- Questions and Answers as seed
+3.3- Search Engine
+
+Test:
+4.1- Function Test
+
+Deployment and production:
+4.1- Switch ChainMap
+4.2- Promotion to the community
+
+
 
