@@ -27,7 +27,7 @@ http://107.181.170.169:3000/
 * 5.2- Promotion to the community - Carlos/S.B.
 
 
-#Decision and Action Items
+# Team Decision and Action Items
 
 Leads make action items, Target Release Date 6/27, 6PM. chainmap.org
 
