@@ -17,7 +17,7 @@ http://107.181.170.169:3000/
 ### Contents:
 * 3.1- Job related category based training materials
 * 3.2- Questions and Answers as seed
-* 3.3- Search Engine
+* 3.3- Search Engine (articles etc.)
 
 ### Test:
 * 4.1- Function Test
