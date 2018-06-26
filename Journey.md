@@ -10,9 +10,12 @@ http://107.181.170.169:3000/
 
 ### UI:
 * 2.1- Cleanup on stuff - Saha(main logic) /Xingfei(validation)
+     - [Registration cleanup] - no phone number, no company needed for normal user registration. 
+
 * 2.2- Vote Action - Saha/George
 * 2.3- Add contents - Saha/Carlos
 * 2.4- Ranking and challenge counts. - Saha/George
+* 2.5- Add back the user profile menu item - Saha/George
 
 ### Contents:
 * 3.1- Job related category based training materials - Carlos/Xingfei
