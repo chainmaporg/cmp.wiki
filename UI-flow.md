@@ -19,7 +19,7 @@
 User Signup form fields:
 
 1. Select Company.  (drop down to select a company)
-(there will also be check box to know whether user want to create a company or not. if user checks that, that means user wants to create a company rather then selecting company from the drop down.Then some more form fields will appear:
+  (there will also be check box to know whether user want to create a company or not. if user checks that, that means user wants to create a company rather then selecting company from the drop down.Then some more form fields will appear:
 
 * Company Name
 * Company information
@@ -196,12 +196,12 @@ The developer should be able to see his profile in his profile page and see Jobs
 	The DB should generate a challenge id for every challenge.
 	The level of difficulty should be set by challenge poster.
 	The category of challenge is set by challenge poster.
-        The time estimation is set by the challenge poster.
+	    The time estimation is set by the challenge poster.
 
 #### Smart Contract
 
 - name: PostChallenge
-- parameters: challengeId,  challengeLevel,  challenge, timeEstimation
+- parameters: address, challengeId,  challengeLevel,  challenge, timeEstimation
 - return: null
 
 ## (11) Any user answer the posted challenge
@@ -218,7 +218,7 @@ The developer should be able to see his profile in his profile page and see Jobs
 
 #### Smart Contract
 - name: AnswerChallenge
-- parameters:challengeId, answerId, answer
+- parameters:address, challengeId, answerId, answer
 
 
 	The token incentive is based on category and difficulty level and also the votes and the timeestimation.
@@ -244,7 +244,7 @@ B. If he clicks on that specific challenges he will be redirected to the challen
 
 #### Smart Contract
 - name: VoteAnswer
-- parameters: answerId,result(like:1,dislike:-1)
+- Parameters: address, answerId,result(like:1,dislike:-1)
 - return: null
 
 Note: A developer can give the answer of his own challenge but wait for for next day and also can not vote of his own challenge.
