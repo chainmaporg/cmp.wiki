@@ -23,3 +23,19 @@
 Brandon tool: [NRC20 token viewer](http://ec2-54-177-112-61.us-west-1.compute.amazonaws.com:8080/)
 
 # (IV) Knowledge Center
+
+# (IV) Issues
+Here's how we define the priority of issues:
+P0 - Critical Outage
+P1 - Highest Priority
+P2 - High Priority
+P3 - Medium Priority
+P4 - Low Priority
+
+- Didn't check empty answer, user can post an empty answer.  (P1)
+- Like && Dislike, there's no limitation, one user should have only one vote for each topic.  (P0)
+- All post can't edit or delete, is it by design? (P1)
+- In user profile, the hyperlink of questions and answers don't work. (P2)
+- If a post is closed, the like and dislike also need to be disable. (P3)
+- In challenge page, the pagination feature should be added.   (P2)
+- In Recently answered page, the count of answers is missed. (P3)
