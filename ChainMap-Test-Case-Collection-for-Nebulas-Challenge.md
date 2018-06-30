@@ -32,10 +32,11 @@ Here's how we define the priority of issues:
 * P3 - Medium Priority
 * P4 - Low Priority
 
-- Didn't check empty answer, user can post an empty answer.  (P1)
+- Didn't check an empty answer, a user can post an empty answer.  (P1)
 - Like && Dislike, there's no limitation, one user should have only one vote for each topic.  (P0)
 - All post can't edit or delete, is it by design? (P1)
 - In user profile, the hyperlink of questions and answers don't work. (P2)
-- If a post is closed, the like and dislike also need to be disable. (P3)
+- If a post is closed, the like and dislike also need to be disabled. (P3)
 - In challenge page, the pagination feature should be added.   (P2)
 - In Recently answered page, the count of answers is missed. (P3)
+- Add payment address doesn't work, if a user didn't provide payment address in register time, there's no way to add it.
