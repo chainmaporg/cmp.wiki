@@ -4,7 +4,7 @@
 
 (III) Smart Contract token work flow
 
-=3.1= - Case: Posting Challenge
+3.1 - Case: Posting Challenge
 
       3.1.1- One user A registers into our system with his NAS Wallet Address (n1xyz1...)
 
