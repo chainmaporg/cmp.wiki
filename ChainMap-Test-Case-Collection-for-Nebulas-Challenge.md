@@ -39,4 +39,5 @@ Here's how we define the priority of issues:
 - If a post is closed, the like and dislike also need to be disabled. (P3)
 - In challenge page, the pagination feature should be added.   (P2)
 - In Recently answered page, the count of answers is missed. (P3)
-- Add payment address doesn't work, if a user didn't provide payment address in register time, there's no way to add it. (P1)
+- Add payment address doesn't work, if a user didn't provide payment address in register time, there's no way to add it. (P3)
+- Make a change in registration form, in payment address field put comments saying ("Nebulas address n1xxx, empty if you do not want NRC20 token reward"). (P2)
