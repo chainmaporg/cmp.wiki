@@ -41,3 +41,5 @@ Here's how we define the priority of issues:
 - In Recently answered page, the count of answers is missed. (P3)
 - Add payment address doesn't work, if a user didn't provide payment address in register time, there's no way to add it. (P3)
 - Make a change in registration form, in payment address field put comments saying ("Nebulas address n1xxx, empty if you do not want NRC20 token reward"). (P2)
+- Registration form page seems all other language context (P1)
+- Forget password button, we can remove if it does not work (P1)
