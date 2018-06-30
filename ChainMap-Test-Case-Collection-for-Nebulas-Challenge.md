@@ -1,10 +1,10 @@
-(I) Registration and Login
+# (I) Registration and Login
 
-(II) Challenge workflow
+# (II) Challenge workflow
 
-(III) Smart Contract token work flow
+# (III) Smart Contract token work flow
 
-3.1 - Case: Posting Challenge
+# 3.1 - Case: Posting Challenge
 
       3.1.1- One user A registers into our system with his NAS Wallet Address (n1xyz1...)
 
@@ -20,4 +20,4 @@
 
       3.1.7 - Use a tool to check the NRC20 token (Brandon tool: [NRC20 token viewer](http://ec2-54-177-112-61.us-west-1.compute.amazonaws.com:8080/))
 
-(IV) Knowledge Center
+# (IV) Knowledge Center
