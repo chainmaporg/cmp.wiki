@@ -26,11 +26,11 @@ Brandon tool: [NRC20 token viewer](http://ec2-54-177-112-61.us-west-1.compute.am
 
 # (V) Issues
 Here's how we define the priority of issues:
-P0 - Critical Outage
-P1 - Highest Priority
-P2 - High Priority
-P3 - Medium Priority
-P4 - Low Priority
+* P0 - Critical Outage
+* P1 - Highest Priority
+* P2 - High Priority
+* P3 - Medium Priority
+* P4 - Low Priority
 
 - Didn't check empty answer, user can post an empty answer.  (P1)
 - Like && Dislike, there's no limitation, one user should have only one vote for each topic.  (P0)
