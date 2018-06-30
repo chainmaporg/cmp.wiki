@@ -18,6 +18,7 @@
 
       3.1.6- The reward was triggered by smart contract, so A is paid and B is paid. The token numbers need to be matched to what was designed
 
-      3.1.7 - Use a tool to check the NRC20 token (Brandon tool: [NRC20 token viewer](http://ec2-54-177-112-61.us-west-1.compute.amazonaws.com:8080/))
+      3.1.7 - Use a tool to check the NRC20 token 
+Brandon tool: [NRC20 token viewer](http://ec2-54-177-112-61.us-west-1.compute.amazonaws.com:8080/)
 
 # (IV) Knowledge Center
