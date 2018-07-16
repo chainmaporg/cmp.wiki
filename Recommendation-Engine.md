@@ -6,8 +6,7 @@ Use Solr's TF-IDF relevancy capabilities to make suggestions.
 
 ## Medium-Term Goals
 Use unsupervised methods to cluster keywords.
-* Create vector representations of documents using solr or using original txt files.
-* Use cosine similarity and clustering to learn relations between keywords.
+* Use text rank to learn relations between keywords.
 * Make suggestions based on keywords related to profile interests.
 
 ## Long-Term Goals
