@@ -1,44 +1,25 @@
-[GZ] 
-((
-_Good start_
-_* but let us go much deeper and let us be specific, what is the time line for each goals._
-_* Better to use use case example to tell what customers shall experience from the recommendations._
-_* Every term (short, medium and longterm), I expected to be all in production and the end goal is to make people have the "best route" to learn and connect. But how to measure the "best route"? Also for each goal_
-))
-## Short-Term Goals
+## Short-Term Goals (As soon as categories are in production.)
 
-Use Solr's TF-IDF relevancy capabilities to make suggestions.
+Use Solr's TF-IDF relevancy capabilities to make suggestions. 
 * Manually create a list of common keywords (+synonyms) that can be selected as user interests on their profile.
-[GZ] 
-((
-_Good idea, but let us be specific, we have category defined already. What are these common keywords, how to generate them and keep a list anywhere?_
-))
+1. Categories can be used as keywords. If categories are insufficient then,
+2. Write down a list of keywords to be stored in the mysql database, just whatever seems relevant to each keyword.
 
 * Use user interests from their profile to make recommendations that are displayed on their profile from a solr search based on relevancy on each keyword.
-[GZ]
-((
-_Be specific, what are the system components which needs to be ready to get the job done?_
-))
+1. Query the mysql database for categories and keywords. (In one day after category selection can be used in production).
+2. Then conduct searches on solr for each keywords, and randomly select 5 results to display on the user's profile. Results are passed as an array through JSON. (Completed.)
+3. Integrate jobs, resources, articles into recommendation engine (Requires all relevant materials to be indexed and stored on the solr search engine.)
+4. Use Case: The user can then click on the url of each object in the JSON, as if they searched and clicked on the resource themselves.
 
 * If no interests are selected, display results from generic selected keywords list.
-[GZ]
-((
-_Good idea, but what are these generic selected keywords? How to get them?_
-))
+1. All category options in user profile will make up the list.
 
-## Medium-Term Goals
+## Medium-Term Goals (1-2 weeks after short term)
 Use unsupervised methods to cluster keywords.
-* Use text rank to learn relations between keywords.
+* Use text rank to learn relations between keywords using a python script in the backend.
 * Make suggestions based on keywords related to profile interests.
-[GZ]
-((
-_What would be the difference which can be measured(key metrics) from the short term solution?_
-))
+Use Case: User will see a more broad range of suggestions, reducing chance of seeing the same link and increasing recommendation usage.
 
-## Long-Term Goals
+## Long-Term Goals (1 week after medium term)
 Integrate into production, automatically schedule calculations as new materials are added, and store the relations into the database.
-[GZ]
-((
-_What would be the difference which can be measured(key metrics) from the short term solution?_
-))
-
+Use Case: User will get better (more data and more articles == better results) and more relevant recommendations as new material is added (or else only previously ranked articles will be able to be recommended). Since the process will be automated, the time for the user to benefit from new article recommendations will be scheduled rather than when someone gets around to run the process.
