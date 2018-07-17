@@ -8,8 +8,8 @@ Use Solr's TF-IDF relevancy capabilities to make suggestions.
 * ### Use user interests from their profile to make recommendations that are displayed on their profile from a solr search based on relevancy on each keyword.
 1. Query the mysql database for categories and keywords. (In one day after category selection can be used in production).
 2. Then conduct searches on solr for each keywords, and randomly select 5 results to display on the user's profile. Results are passed as an array through JSON. (Completed.)
-3. Integrate jobs, resources, articles into recommendation engine (Requires all relevant materials to be indexed and stored on the solr search engine.)
-4. Use Case: The user can then click on the url of each object in the JSON, as if they searched and clicked on the resource themselves.
+3. Integrate jobs, resources, articles into recommendation engine **(RISK: Requires all relevant materials to be indexed and stored on the solr search engine.)**
+4. Use Case: The user can then click on the url of each object in the JSON, as if they searched and clicked on the resource themselves. **(Requires user profile box for recommendations.)**
 
 * ### If no interests are selected, display results from generic selected keywords list.
 1. All category options in user profile will make up the list.
@@ -22,4 +22,4 @@ Use Case: User will see a more broad range of suggestions, reducing chance of se
 
 ## Long-Term Goals (1 week after medium term)
 * Integrate into production, automatically schedule calculations as new materials are added, and store the relations into the database.
-* Use Case: User will get better (more data and more articles == better results) and more relevant recommendations as new material is added (or else only previously ranked articles will be able to be recommended). Since the process will be automated, the time for the user to benefit from new article recommendations will be scheduled rather than when someone gets around to run the process.
+* Use Case: User will get better (more data and more articles == better results) and more relevant recommendations as new material is added (or else only previously ranked articles will be able to be recommended). Since the process will be automated, the time for the user to benefit from new article recommendations will be scheduled rather than when someone gets around to run the process. **(RISK: Back end engine needs to be able to run python scripts or script must be translated into JS)**
