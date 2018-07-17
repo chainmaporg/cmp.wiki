@@ -1,17 +1,17 @@
 ## Short-Term Goals (As soon as categories are in production.)
 
 Use Solr's TF-IDF relevancy capabilities to make suggestions. 
-* Manually create a list of common keywords (+synonyms) that can be selected as user interests on their profile.
+* ### Manually create a list of common keywords (+synonyms) that can be selected as user interests on their profile.
 1. Categories can be used as keywords. If categories are insufficient then,
 2. Write down a list of keywords to be stored in the mysql database, just whatever seems relevant to each keyword.
 
-* Use user interests from their profile to make recommendations that are displayed on their profile from a solr search based on relevancy on each keyword.
+* ### Use user interests from their profile to make recommendations that are displayed on their profile from a solr search based on relevancy on each keyword.
 1. Query the mysql database for categories and keywords. (In one day after category selection can be used in production).
 2. Then conduct searches on solr for each keywords, and randomly select 5 results to display on the user's profile. Results are passed as an array through JSON. (Completed.)
 3. Integrate jobs, resources, articles into recommendation engine (Requires all relevant materials to be indexed and stored on the solr search engine.)
 4. Use Case: The user can then click on the url of each object in the JSON, as if they searched and clicked on the resource themselves.
 
-* If no interests are selected, display results from generic selected keywords list.
+* ### If no interests are selected, display results from generic selected keywords list.
 1. All category options in user profile will make up the list.
 
 ## Medium-Term Goals (1-2 weeks after short term)
