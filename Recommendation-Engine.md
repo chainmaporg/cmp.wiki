@@ -21,5 +21,5 @@ Use unsupervised methods to cluster keywords.
 Use Case: User will see a more broad range of suggestions, reducing chance of seeing the same link and increasing recommendation usage.
 
 ## Long-Term Goals (1 week after medium term)
-Integrate into production, automatically schedule calculations as new materials are added, and store the relations into the database.
-Use Case: User will get better (more data and more articles == better results) and more relevant recommendations as new material is added (or else only previously ranked articles will be able to be recommended). Since the process will be automated, the time for the user to benefit from new article recommendations will be scheduled rather than when someone gets around to run the process.
+* Integrate into production, automatically schedule calculations as new materials are added, and store the relations into the database.
+* Use Case: User will get better (more data and more articles == better results) and more relevant recommendations as new material is added (or else only previously ranked articles will be able to be recommended). Since the process will be automated, the time for the user to benefit from new article recommendations will be scheduled rather than when someone gets around to run the process.
