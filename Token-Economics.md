@@ -4,7 +4,7 @@
 ## Proposed Token Economics
 
 ### Part 1 - Distinguishing between a public token and private token.  
-A public token is one that is traded in the open market, and is subject to price action volatility of the market place.  For example, a token listed on an exchange is a public token.  A private token is the opposite, has price action volatility and is used on a private platform.  
+A public token is one that is traded in the open market, and is subject to price action volatility of the market place.  For example, a token listed on an exchange is a public token.  A private token is the opposite, has no price action volatility and is used on a private platform.  
 
 ### Part 2 - Using private tokens for Incentive Distribution
 Individuals who contribute to learning/development directed by blockchain companies may be rewarded with private tokens offered by Chainmap.org.  An example in can be drawn from having tokens to play in an arcade, tokens are only valuable for use and exchanged within the arcade (the platform) and no other place. 
