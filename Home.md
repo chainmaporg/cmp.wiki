@@ -11,3 +11,5 @@ Welcome to the cmp wiki!
 [Project Plan](https://github.com/chainmaporg/chainmap/wiki/Project-001----ChainDev-Market-Place)
 
 [Operation](https://github.com/chainmaporg/cmp/wiki/Operation)
+
+[Token Economics](https://github.com/chainmaporg/cmp/wiki/Token-Economics)
