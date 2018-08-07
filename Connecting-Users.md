@@ -6,6 +6,7 @@
 ### New pages:
 * Display all "display my profile" users on a "Users" page, sorted by token ranking.
 * Users which select display my profile will have a public profile page.
+* User message page.
 
 ### Backend changes:
 * DB for storing messages, with future plans for encrypting messages with a key for user privacy.
