@@ -144,7 +144,7 @@ We should have a "tea" room for people who can introduce each other to the commu
 
 Every week, chainmap shall post a weekly challenge and allow developer to compete and get the reward.
 
-## Developer Get project
+## Developer Gets project
 
 ### Blockchain record is seen as profile (5)
 Developer's profile can be seen by project owners.
