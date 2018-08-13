@@ -20,3 +20,10 @@ Some of the typical things people want to learn:
 7. Uncover key connections and advisors enrolled in multiple projects.
 8. Uncover investors supporting multiple projects.
 9. Associate smart contracts to access expertise.
+
+# Key principals chainmap of V3.0 (open source map)
+1. The map can be created and enhanced by the community and recorded in Blockchain.
+2. Developers gain reputation by contribute to a better version of the map.
+3. The map is showing a "solution" story rather than pieces of un-relevant info which you google search.
+4. The developer communication among peers and groups shall be highlighted.
+
