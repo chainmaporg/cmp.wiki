@@ -137,10 +137,10 @@ Every week, chainmap shall post a weekly challenge and allow developer to compet
 
 ## Developer Get project
 
-###Blockchain record is seen as profile (5)
+### Blockchain record is seen as profile (5)
 Developer's profile can be seen by project owners.
 
-###Developer get connected by the project (5)
+### Developer get connected by the project (5)
 
 The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
