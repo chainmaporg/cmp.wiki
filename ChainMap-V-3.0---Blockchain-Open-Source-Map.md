@@ -42,7 +42,7 @@ Some of the typical things people want to learn:
 
 4. The developer communication among peers and groups shall be highlighted.
 
-The example of the knowledge map is:
+The example of the knowledge map is (work from Nifty):
 ![Knowledge Map](https://github.com/chainmaporg/cmp/blob/master/roadmap/knowledge_map.jpg)
 
 # Xmind Graph
