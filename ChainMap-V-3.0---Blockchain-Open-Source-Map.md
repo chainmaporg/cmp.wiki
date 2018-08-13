@@ -40,6 +40,10 @@ Some of the typical things people want to learn:
 
 4. The developer communication among peers and groups shall be highlighted.
 
+# Xmind Graph
+
+![V30](https://github.com/chainmaporg/cmp/blob/master/roadmap/ChainMap_v30.jpg)
+
 # V3.0 Categories
 
 ## Token Services
