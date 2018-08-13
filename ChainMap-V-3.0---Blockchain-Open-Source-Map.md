@@ -1,5 +1,7 @@
 The vision of the chainmap is to allow developers to learn in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy to use "mapping" - find solution, add contribution and make connections.
 
+Note: the (number) of the feature is the importance index 1-5.
+
 # Challenges
 
 The problems of the current knowledge training and engagement and V3.0 shall be addressed accordingly:
