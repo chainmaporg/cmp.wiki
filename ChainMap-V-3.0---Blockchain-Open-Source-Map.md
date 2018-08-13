@@ -50,40 +50,97 @@ Expected outcome: A new smart contract framework.
 
 ## Xhub Blockchain Club
 
-### Connection Data Sharing - free download
+### ChainMap report Data Sharing - download package
 
+Chainmap customers shall get regular download packages which shall have insights of the blockchain community analytics report, the map report. For example the VC connection report or social group connection report.
 
-### Solution Architecture committe - review/eval white paper
+### Solution Architecture committee - review/eval white paper
+
+White paper is a special entity in the chainmap and we can form a solution architecture committee to review and validate the white paper. Since some white paper shall be "private", so it shall be currently handled as manual operation.  
+
 
 ## Developer Learn
+
 ### Developer Search Solutions - find a area of map (5)
+
+The solutions shall be presented and the map matching to the solution shall be presented. And developers can get the solution in a extreme simple way. 
+
+Example: " Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information."
+
+Expected outcome: A knowledge map matching to the query and nodes and connections around the map.
+
 ### Developer take classes - action from the map (3)
+
+
 ### Developer read training materials and get a quick challenge (4)
+
+Each training material shall be associated to one or many map entities and one of the action to be taken on the node is "get training", and if the developers selects it, it shall present a challenge(quiz) for the domain. And the quiz can be organised in challenge board.  
+
 ### Put github projects in map and connect person and project (5)
+
+Some map nodes around one entity in the map are github projects. If developers select to join the github and they shall reported to chainmap and the tracking records in the github can be pulled from github and showed in the profile. Developers can add the github project they have been engaged in the repo.
+
+Expected outcome: Github collection within chainmap and developers can engage. 
 
 
 ## Developer Use it every day
 
 ### Developer can play a game quickly (mapping) (5)
+
+A game is a effort for mapping for knowledge developers. We should be able to add developers:
+1. Add a node (e.g. github project or article) quickly
+2. Add vote easy
+3. Show all games easy (arranging by hotness) in the game board
+
+Thought: maybe we can rename challenge board to "game board" or "mapping board"?
+
+Expected outcome: A UI for a quick engagement on games.
+
 ### Developer can vote a game (mapping transactions) (4)
+
 ### Get team built - Enable room build for multiple developers (4)
+For a category of games (e.g. HyperLedger), we should be able to allow relevant developers get together and communicate each other. So people can discuss their mapping within that category.
+
 ### Get personal message (5)
+Peer to peer communication channel shall be enabled.
+
 ### Developer can share a map to his friends and get rewarded (5)
+A url within Chainmap which can be shared and people can click and come back to Chainmap and add the view count. And when the view count is coming from one member, then the user shall get a reward by CMAP token.
 
 ## Develope rank higher
 
 ### Post challenges - mapping invite (4)
-### Answer challenges - mapping a node candidate (4)
-### Allow comments
+
+Posting a challenge is to invite people for a new mapping. So we need to combine this new concept and change the UI accordingly.
+
+Expected outcome: Allow the answers becoming the "node" candidates of the map.
+
+### Answer challenges - mapping a node candidate and allow comments (4)
+
+Answer a challenge is to build a node. And the comments are the room communication of the mapping. People can vote on it.
+
 ### Share articles - add a mapping node (4)
+
+Sharing a article is to build a node. And the comments are the room communication of the mapping.  People can vote on it.
+
 ### Knowledge "map" nodes can get votes (5)
+
+Get votes and store in Blockchain.
+
 ### Developer Broadcast themself (5)
+
+We should have a "tea" room for people who can introduce each other to the community. This should be for new developers. 
+
 ### Weekly competition and rewards by tokens
 
+Every week, chainmap shall post a weekly challenge and allow developer to compete and get the reward.
 
 ## Developer Get project
 
 ###Blockchain record is seen as profile (5)
+Developer's profile can be seen by project owners.
+
 ###Developer get connected by the project (5)
 
+The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
