@@ -1,16 +1,15 @@
-The vision of the chainmap is to allow developers to learn in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy to use "mapping" - find solution, add contribution and make connections.
+The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections.
 
 Note: the (number) of the feature is the importance index 1-5.
 
 # Challenges
 
-The problems of the current knowledge training and engagement and V3.0 shall be addressed accordingly:
+The problems in the current eco-system where chainmap V3.0 shall address accordingly:
 
-1. Slow to learn a relevant knowledge.
-2. Hard to connect with relevant people and companies.
-3. No good ranking for the capability of the person.
+1. Slow to learn a relevant end to end solution because of the complexity of the domain.
+2. Hard to connect with relevant people and companies because the players are not in one place and no background and capability check to know these people.
 
-# Exampel solution of the chainmap of V3.0
+# Example solution of the chainmap of V3.0
 
 Some of the typical things people want to learn:
 
@@ -34,18 +33,18 @@ Some of the typical things people want to learn:
 
 # Key principals chainmap of V3.0 (open source map)
 
-1. The map can be created and enhanced by the community and recorded in Blockchain.
+1. The knowledge open source map can be created and enhanced by the community and the mapping was recorded in the Blockchain.
 
-2. Developers gain reputation by contribute to a better version of the map.
+2. Developers gain reputation by contributing to a better version of the map by engaging with the games (mapping).
 
-3. The map is showing a "solution" story rather than pieces of un-relevant info which you google search.
+3. The map is showing a "solution" story rather than pieces of un-relevant info.
 
-4. The developer communication among peers and groups shall be highlighted.
+4. The developer communication among peers and groups shall be greatly enhanced.
 
 The example of the knowledge map is (work from Nifty):
 ![Knowledge Map](https://github.com/chainmaporg/cmp/blob/master/roadmap/knowledge_map.jpg)
 
-# Xmind Graph
+# Xmind Graph on the work scope in one picture
 
 ![V30](https://github.com/chainmaporg/cmp/blob/master/roadmap/ChainMap_v30.jpg)
 
@@ -53,7 +52,7 @@ The example of the knowledge map is (work from Nifty):
 
 ## Token Services
 ### General Smart Contract to support any mapping transactions (5)
-Mapping transactions are the actions making the open source map better. This includes adding/deleting a node, such as add new training materials or make a node obsoleted. The votes from the community are also needed to be recorded in the blockchain as the proof of the node. The smart contract should be generic enough to support other vertical knowledges. The storage(balance of the token and mapping activities) and the logic contract shall be separated. It should be easy to add new functions with the new smart contract framework.
+Mapping transactions are the actions which make the knowledge map better. This includes adding/deleting a node, such as adding new training materials or making a node obsoleted. The votes from the community are also needed to be recorded in the blockchain. The smart contract should be generic enough to support other vertical knowledge mapping. The storage(balance of the token and mapping activities) and the logic contract shall be separated. It should be easy to add new functions within the new smart contract framework.
 
 Expected outcome: A new smart contract framework.
 
@@ -63,10 +62,13 @@ Expected outcome: A new smart contract framework.
 
 Chainmap customers shall get regular download packages which shall have insights of the blockchain community analytics report, the map report. For example the VC connection report or social group connection report.
 
+Expected outcome: Download package of the map reports.
+
 ### Solution Architecture committee - review/eval white paper
 
 White paper is a special entity in the chainmap and we can form a solution architecture committee to review and validate the white paper. Since some white paper shall be "private", so it shall be currently handled as manual operation.  
 
+Expected outcome: A committee and process.
 
 ## Developer Learn
 
@@ -83,11 +85,11 @@ Expected outcome: A knowledge map matching to the query and nodes and connection
 
 ### Developer read training materials and get a quick challenge (4)
 
-Each training material shall be associated to one or many map entities and one of the action to be taken on the node is "get training", and if the developers selects it, it shall present a challenge(quiz) for the domain. And the quiz can be organised in challenge board.  
+Each training material node shall be associated to one or many map entities and one of the action to be taken on the node is "get training", and if the developers selects it, it shall present a challenge(quiz) for the domain. And the quiz can be organised in challenge board (game room).  
 
 ### Put github projects in map and connect person and project (5)
 
-Some map nodes around one entity in the map are github projects. If developers select to join the github and they shall reported to chainmap and the tracking records in the github can be pulled from github and showed in the profile. Developers can add the github project they have been engaged in the repo.
+One type of map nodes around one entity in the map are github projects. If developers select to join the github project and they shall report to chainmap and the tracking records in the github can be pulled from github and shown in the profile. Developers can add the github projects they have been engaged as one mapping action.
 
 Expected outcome: Github collection within chainmap and developers can engage. 
 
@@ -96,37 +98,37 @@ Expected outcome: Github collection within chainmap and developers can engage.
 
 ### Developer can play a game quickly (mapping) (5)
 
-A game is a effort for mapping for knowledge developers. We should be able to add developers:
+A game is a effort for mapping by knowledge developers. We should be able to:
 1. Add a node (e.g. github project or article) quickly
 2. Add vote easy
 3. Show all games easy (arranging by hotness) in the game board
 
-Thought: maybe we can rename challenge board to "game board" or "mapping board"?
+The challenge board is also called "game board" or "mapping board" in the V3.0.
 
 Expected outcome: A UI for a quick engagement on games.
 
 ### Developer can vote a game (mapping transactions) (4)
 
 ### Get team built - Enable room build for multiple developers (4)
-For a category of games (e.g. HyperLedger), we should be able to allow relevant developers get together and communicate each other. So people can discuss their mapping within that category.
+For a category of games (e.g. HyperLedger), we should be able to allow relevant developers get together and communicate each other. So people can discuss within that category.
 
 ### Get personal message (5)
 Peer to peer communication channel shall be enabled.
 
 ### Developer can share a map to his friends and get rewarded (5)
-A url within Chainmap which can be shared and people can click and come back to Chainmap and add the view count. And when the view count is coming from one member, then the user shall get a reward by CMAP token.
+A url within Chainmap can be shared, and people can click and come back to Chainmap and have the view count increased. When the view count is coming from one member's contribution/referral, then the user shall get a reward by CMAP token.
 
 ## Develope rank higher
 
 ### Post challenges - mapping invite (4)
 
-Posting a challenge is to invite people for a new mapping. So we need to combine this new concept and change the UI accordingly.
+Posting a challenge is to invite people on a new mapping. So we need to combine this new concept and change the UI accordingly.
 
 Expected outcome: Allow the answers becoming the "node" candidates of the map.
 
 ### Answer challenges - mapping a node candidate and allow comments (4)
 
-Answer a challenge is to build a node. And the comments are the room communication of the mapping. People can vote on it.
+Answering a challenge is to build a node. And the comments as the room communication of the mapping shall be allowed and people can vote on it.
 
 ### Share articles - add a mapping node (4)
 
