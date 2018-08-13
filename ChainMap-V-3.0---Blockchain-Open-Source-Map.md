@@ -1,4 +1,4 @@
-The vision of the chainmap is to allow developers to learn in a fastest way and rank higher so they can get a better career.
+The vision of the chainmap is to allow developers to learn in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy to use "mapping" - find solution, add contribution and make connections.
 
 # Challenges
 
