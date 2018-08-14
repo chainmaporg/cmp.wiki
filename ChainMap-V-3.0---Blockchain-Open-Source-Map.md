@@ -1,4 +1,4 @@
-Note: The V3.0 is based on the discussion between chainmap and Nifty (Luigi Assom) on the knowledge map integration initiative. 
+(Note: The V3.0 is based on the discussion between chainmap and Nifty (Luigi Assom) on the knowledge map integration initiative.)
 
 The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections. 
 
