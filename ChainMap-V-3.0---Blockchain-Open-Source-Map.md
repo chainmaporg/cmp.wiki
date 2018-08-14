@@ -1,3 +1,5 @@
+Note: The V3.0 is based on the discussion between chainmap and Nifty (Luigi Assom) on the knowledge map integration initiative. 
+
 The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections. 
 
 The map based UI shall hope to lift the user experience of quick learning and easy game-like engagement. 
@@ -160,6 +162,7 @@ Developer's profile can be seen by project owners.
 
 The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
-## Refernces
+## References
+
 [1] - Open street Map https://en.wikipedia.org/wiki/OpenStreetMap
 
