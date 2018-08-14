@@ -10,7 +10,8 @@ Note: the (number) of the feature is the importance index 1-5.
 
 The problems in the current eco-system where chainmap V3.0 shall address accordingly:
 
-1. Slow to learn a relevant end to end solution because of the complexity of the domain.
+1. Slow to learn a relevant end to end solution because of the complexity of the domain and huge number of mislead info.
+
 2. Hard to connect with relevant people and companies because the players are not in one place and no background and capability check to know these people.
 
 # Example solution of the chainmap of V3.0
