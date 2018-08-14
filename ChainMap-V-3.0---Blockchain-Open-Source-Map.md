@@ -160,3 +160,6 @@ Developer's profile can be seen by project owners.
 
 The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
+## Refernces
+[1] - Open street Map https://en.wikipedia.org/wiki/OpenStreetMap
+
