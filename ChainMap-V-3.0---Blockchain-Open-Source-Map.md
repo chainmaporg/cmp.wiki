@@ -162,6 +162,10 @@ Developer's profile can be seen by project owners.
 
 The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
+### Developer(s) adds successful project (5)
+A group of Developer(s) can add their successful project resources into ChainMap platform, including Architecture Diagram, project roadmap/timeline, source code, issue logs, testing and deployment logs. Example would be food security or audit
+ trail of Medical equipment, medicine/drugs, vaccines. This will encourage other businesses, non-profit sponsors(such as Gates Foundation) to use these projects as templates for their own projects. Developer(s) can benefit by getting hired as consultants for future projects.
+
 ## References
 
 [1] - Open street Map https://en.wikipedia.org/wiki/OpenStreetMap
