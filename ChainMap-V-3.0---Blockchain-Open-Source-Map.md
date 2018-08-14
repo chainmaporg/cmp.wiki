@@ -1,4 +1,8 @@
-The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections.
+The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections. 
+
+The map based UI shall hope to lift the user experience of learning and engagement. 
+
+Open source map means the crowd making the digital asset - the blockchain map (chainmap). The blockchain brings the ownership and incentive to make this global knowledge map.
 
 Note: the (number) of the feature is the importance index 1-5.
 
