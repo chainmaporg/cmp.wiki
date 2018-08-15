@@ -233,6 +233,7 @@ Every doc shall be associated with the knowledge map node id
 3. The blockchain storage which storing the mapping transactions and incentive smart contracts.
 
 The AI ranking shall provide the optimised way for the learning path.
+![Data Architecture](https://github.com/chainmaporg/cmp/blob/master/roadmap/data-architecture.jpg)
 
 ## Nifty To Do
 
