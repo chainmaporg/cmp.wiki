@@ -17,7 +17,8 @@ It is hard to connect with relevant people and companies because the players are
 
 # Example solution description in Chainmap V3.0
 
-For people with these questions below. ChainMap shall build partnership with [http://nifty.works/about/oqJZakwgd88aLz5O/block-chain-database#topic-article](Nifty)to address:
+For people with these questions below. ChainMap shall build partnership with 
+[Nifty](http://nifty.works/about/oqJZakwgd88aLz5O/block-chain-database#topic-article)to address:
 
 1. Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.
 
