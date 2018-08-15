@@ -79,7 +79,6 @@ Mapping transactions are the actions which make the knowledge map better. This i
 
 * Adding/deleting a node, such as adding new training materials or making a node obsoleted. 
 * Changing the weight of the node through voting
-* Changing the attributes of the node (metadata)
 
 The smart contract storage shall include:
 * balance of the token for each account
@@ -108,7 +107,7 @@ Each training material node shall be associated to one or many map entities and 
 
 ### Put github projects in map and connect person and project
 
-One type of map nodes around one entity in the map are github projects. If developers select to join the github project and they shall report to chainmap and the tracking records in the github can be pulled from github and shown in the profile. Developers can add the github projects they have been engaged as one mapping action. The engagement of the developer is the attributes which can be queried from the search.
+One type of map nodes around one entity in the map are github projects. If developers select to join the github project and they shall report to chainmap and the tracking records in the github can be pulled from github and shown in the profile. Developers can add the github projects they have been engaged as one mapping action. The engagement of the developer to a project is to have a new node which can be queried from the search.
 
 Expected outcome: Github collection within chainmap and developers can engage. 
 
