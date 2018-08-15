@@ -199,7 +199,7 @@ The node object shall have:
 
 * The parent Node id
 
-* The node attributes - (a) name-value pairs of the attributes
+* The node attributes - name-value pairs of the attributes, we shall have standard names to be selected to construct the nodes while allow customer put their own "tags" as the new name of the node.
 
 * Author of the Node
 
