@@ -172,22 +172,20 @@ e. Personal recommendation widget (chainmap user profile)
 
 f. Solution addition widget (chainmap users can add the solution and relevant map)
 
-## Some example user experiences
+## Solution and Data
 
-### a. Solution search extremely easy
+### a. Solution search
 
-The user can use natural language to search the solution such as " Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.", Long term, we can use "chatbot" way to do it. See: https://www.linkedin.com/pulse/chatbots-enterprise-george-zhao/, Short term, we can build our solution list and make a best match on what user typed and what is available in the list.
+The user can use natural language to search the solution such as " Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.", Long term, we can use "chatbot" way to do it. See: [ChatBot](https://www.linkedin.com/pulse/chatbots-enterprise-george-zhao/), Short term, we can build our solution list and make a best match on what user typed and what is available in the list.
 
- 
-### b. Learning through map navigation
+Solution list shall be the "routes" of the real world map and shall store in the database with these attributes:
 
-The highlighted nodes shall be the "interests" of the user and the relevant entities of the solution.
-
-Personal recommendation plays a major role here.
-
+* Solution ID: The unique solution id
+* Map Node list: The list of the relevant knowledge map
+* Personal recommendation: Learning path highlight
 
 
-### c. People can add the node (leaf nodes) to the core map and the records are stored in Blockchain
+### b. People can add the node (leaf nodes) to the core map and the records are stored in Blockchain
 
 * Share article (add leaf nodes)
 
@@ -195,21 +193,32 @@ Personal recommendation plays a major role here.
 
 * Add projects (add leaf nodes)
 
+The node object shall be constructed in chainmap database and database expose API to Nifty for the knowledge map construction.
+
+The node object shall have:
+
+* The parent Node id
+
+* The node attributes - (a) name-value pairs of the attributes
+
+* Author of the Node
+
+* The Url of the node
 
 
-### d. Solution add easy
 
-It shall be the association of the map and the solution query.
+### c. Solution addition
+
+Adding a solution in the solution map, it shall create the solution object and fill in the attributes and add into the repo through a API.
 
 
-
-### e. People and project search easy (connect easy)
-
-Using the matching algorithm to find the best matching.
+### d. People and project search
 
 People Ranking are based on people's mapping capability which is recorded in Blockchain.
 
 Project ranking is also possible.
+
+The people and porjects are special nodes in the network, so basically it is based on the node finding algorithm.
 
 
 ## Nifty To Do
