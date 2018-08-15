@@ -15,7 +15,7 @@ Developers' digital asset - the contribution to the blockchain knowledge map (ch
 
 1. Learning challenge
 
-Because of the complexity of the blockchain domain and huge number of mislead info. It is slow to learn a relevant end-to-end solution.  The articles you find in Stack Overflow or Google search is often the one technical aspect oriented rather than an end-to-end solution, so you know all relevant information in one peek. For people who are looking for solution map or the learning materials around the solution map, it is often lacked the context based learning path recommendations.
+Because of the complexity of the blockchain domain and huge number of mislead info. It is slow to learn a relevant end-to-end solution.  The articles you find in Stack Overflow or Google search is often the one technical aspect oriented rather than an end-to-end solution, so it is hard for you to know all relevant information in one peek. For people who are looking for solution map or the learning materials around the solution map, it is often lacked the context based learning path recommendations.
 
 2. Connect Challenge
 
