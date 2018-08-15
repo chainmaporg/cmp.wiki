@@ -15,9 +15,9 @@ It is slow to learn a relevant end to end solution because of the complexity of 
 
 It is hard to connect with relevant people and companies because the players are all around the world and no background and capability check to know these people. The reason for a high cost of the recruiting fees is the lacking of a good connect platform especially for freelancers.
 
-# Example solution of the chainmap of V3.0
+# Example solution description in Chainmap V3.0
 
-Some of the typical things people want to learn:
+For people with these questions below. ChainMap shall build partnership with [http://nifty.works/about/oqJZakwgd88aLz5O/block-chain-database#topic-article](Nifty)to address:
 
 1. Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.
 
