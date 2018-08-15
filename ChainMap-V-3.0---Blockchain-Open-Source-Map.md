@@ -6,7 +6,6 @@ The map based UI shall hope to lift the user experience of quick learning and ea
 
 Open source map means the crowd making the digital asset - the blockchain map (chainmap). The blockchain brings the ownership and incentive to make this global knowledge map.
 
-Note: the (number) of the feature is the importance index 1-5.
 
 # Challenges
 
@@ -79,7 +78,7 @@ Expected outcome: A committee and process.
 
 ## Developer Learn
 
-### Developer Search Solutions - find a area of map (5)
+### Developer Search Solutions - find a area of map
 
 The solutions shall be presented and the map matching to the solution shall be presented. And developers can get the solution in a extreme simple way. 
 
@@ -87,14 +86,14 @@ Example: " Tell me how to set up a blockchain for simplest Dapp. What do I have 
 
 Expected outcome: A knowledge map matching to the query and nodes and connections around the map.
 
-### Developer take classes - action from the map (3)
+### Developer take classes - action from the map
 
 
-### Developer read training materials and get a quick challenge (4)
+### Developer read training materials and get a quick challenge
 
 Each training material node shall be associated to one or many map entities and one of the action to be taken on the node is "get training", and if the developers selects it, it shall present a challenge(quiz) for the domain. And the quiz can be organised in challenge board (game room).  
 
-### Put github projects in map and connect person and project (5)
+### Put github projects in map and connect person and project
 
 One type of map nodes around one entity in the map are github projects. If developers select to join the github project and they shall report to chainmap and the tracking records in the github can be pulled from github and shown in the profile. Developers can add the github projects they have been engaged as one mapping action.
 
@@ -103,7 +102,7 @@ Expected outcome: Github collection within chainmap and developers can engage.
 
 ## Developer Use it every day
 
-### Developer can play a game quickly (mapping) (5)
+### Developer can play a game quickly (mapping)
 
 A game is a effort for mapping by knowledge developers. We should be able to:
 1. Add a node (e.g. github project or article) quickly
@@ -114,38 +113,38 @@ The challenge board is also called "game board" or "mapping board" in the V3.0.
 
 Expected outcome: A UI for a quick engagement on games.
 
-### Developer can vote a game (mapping transactions) (4)
+### Developer can vote a game (mapping transactions)
 
-### Get team built - Enable room build for multiple developers (4)
+### Get team built - Enable room build for multiple developers
 For a category of games (e.g. HyperLedger), we should be able to allow relevant developers get together and communicate each other. So people can discuss within that category.
 
 ### Get personal message (5)
 Peer to peer communication channel shall be enabled.
 
-### Developer can share a map to his friends and get rewarded (5)
+### Developer can share a map to his friends and get rewarded
 A url within Chainmap can be shared, and people can click and come back to Chainmap and have the view count increased. When the view count is coming from one member's contribution/referral, then the user shall get a reward by CMAP token.
 
 ## Develope rank higher
 
-### Post challenges - mapping invite (4)
+### Post challenges - mapping invite
 
 Posting a challenge is to invite people on a new mapping. So we need to combine this new concept and change the UI accordingly.
 
 Expected outcome: Allow the answers becoming the "node" candidates of the map.
 
-### Answer challenges - mapping a node candidate and allow comments (4)
+### Answer challenges - mapping a node candidate and allow comments
 
 Answering a challenge is to build a node. And the comments as the room communication of the mapping shall be allowed and people can vote on it.
 
-### Share articles - add a mapping node (4)
+### Share articles - add a mapping node
 
 Sharing a article is to build a node. And the comments are the room communication of the mapping.  People can vote on it.
 
-### Knowledge "map" nodes can get votes (5)
+### Knowledge "map" nodes can get votes
 
 Get votes and store in Blockchain.
 
-### Developer Broadcast themself (5)
+### Developer Broadcast themself
 
 We should have a "tea" room for people who can introduce each other to the community. This should be for new developers. 
 
@@ -155,14 +154,15 @@ Every week, chainmap shall post a weekly challenge and allow developer to compet
 
 ## Developer Gets project
 
-### Blockchain record is seen as profile (5)
+### Blockchain record is seen as profile
 Developer's profile can be seen by project owners.
 
-### Developer get connected by the project (5)
+### Developer get connected by the project
 
 The project shall be a node within the map and developers can be connected into the project with the self-joining or project owner's selection. Project owner shall needs to spend tokens to add the project into the map and later on hiring.
 
-### Developer(s) adds successful project (5)
+### Developer(s) adds successful project
+
 A group of Developer(s) can add their successful project resources into ChainMap platform, including Architecture Diagram, project roadmap/timeline, source code, issue logs, testing and deployment logs. Example would be food security or audit
  trail of Medical equipment, medicine/drugs, vaccines. This will encourage other businesses, non-profit sponsors(such as Gates Foundation) to use these projects as templates for their own projects. Developer(s) can benefit by getting hired as consultants for future projects.
 
