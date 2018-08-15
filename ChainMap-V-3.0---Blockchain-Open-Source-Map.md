@@ -1,19 +1,23 @@
 (Note: The V3.0 is based on the discussion between chainmap and Nifty (Luigi Assom) on the knowledge map integration initiative.)
 
-The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the very easy-to-use "mapping" tool - find solution, make contribution and get connections. The user's experience in ChainMap platform shall be a joyful "gaming" experience for a fastest learning and rewarding. The knowledge map with the extended connect network shall be a big asset for the vertical industry. The framework to build the vertical can be extended to other verticals.
+The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the easy-to-use tool - find solution, make contribution and get connections. The user's experience in ChainMap platform shall be a joyful "gaming" experience for a fastest learning and rewarding. 
 
-Developers' digital asset - the contribution to the blockchain knowledge map (chainmap) shall be certified in the blockchain through an open source way mechanism. Developers shall get incentives through smart contracts by the contribution.
+The knowledge map with the extended connect network shall be the asset repository for the vertical industry. It shall enable a much accurate way to solution and people search.
+
+The framework to build the vertical can be extended to other verticals.
+
+Developers' digital asset - the contribution to the blockchain knowledge map (chainmap) shall be certified in the blockchain through an open source mechanism. Developers shall get incentives through smart contracts through triggered actions.
 
 
 # Challenges
 
 1. Learning challenge
 
-It is slow to learn a relevant end to end solution because of the complexity of the domain and huge number of mislead info. The article you found in Stack Overflow or Google search is often the one technical aspect oriented rather than an end to end solution oriented. For people who are looking for solution map or the learning materials around the solution map, it is often lacked the context sensitive info for a best learning path.
+Because of the complexity of the blockchain domain and huge number of mislead info. It is slow to learn a relevant end-to-end solution.  The articles you find in Stack Overflow or Google search is often the one technical aspect oriented rather than an end-to-end solution, so you know all relevant information in one peek. For people who are looking for solution map or the learning materials around the solution map, it is often lacked the context based learning path recommendations.
 
 2. Connect Challenge
 
-It is hard to connect with relevant people and companies because the players are all around the world and no background and capability check to know these people. The reason for a high cost of the recruiting fees is the lacking of a good connect platform especially for freelancers.
+It is hard to connect because the developers and projects are all around the world and it is hard to get background and capability info to know these people. The results for a high cost of the recruiting fees is the proof of lacking of a good connect platform available, especially for freelancers.
 
 # Example solution description in Chainmap V3.0
 
@@ -22,7 +26,7 @@ For people with these questions below. ChainMap shall build partnership with
 
 ### 1. Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.
 
-User experience: Users should be able to raise the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different. By clicking on the map nodes, the information shall be able to show easily. 
+User experience: Users should be able to raise the question in natural language and the knowledge map can show. Based on the user's profile information(e.g. an UI developer or an IPFS developer), the details of the solution map can be highlighted differently. By clicking on the map nodes, the detailed information can show. 
 
 ### 2. Tell me about differences between Proofs-of-*Computation* (Work, stake, etch) at blockchain. Explain me the key differences.
 
@@ -30,15 +34,15 @@ User experience: Users should be able to raise the question in natural language 
 
 ### 3. Tell me what is utility and what is security, and why are they associated to blockchain.
 
-User experience: Users should be able to raise the question in natural language and the generic knowledge map should be able to show. There could be an article which is best described the difference as one extended node in the map and it can be showed and the article can linked back to the original factual knowledge network.
+User experience: Users should be able to raise the question in natural language and the generic knowledge map can show. There could be an article as one extended node and the article can linked back to the original factual knowledge network.
 
 ### 4. Explain me how cryptography is transforming finance. Explain me the fundamental concepts to understand why and how blockchain can transform logistic in global supply (or food security, eg. WFP).
 
-User experience: Users should be able to raise the question in natural language and the solution map should be able to show with examples of the supply chain use cases. 
+User experience: Users should be able to raise the question in natural language and the solution map can show with examples of the supply chain use cases. 
 
 ### 5. Explain me which are the key legal aspects for running an ICOs. Show me the countries to do it, why it is better to do it there.
 
-User experience: Users should be able to raise the question in natural language and the relevant article shall be showed and linked back with the factual knowledge network.
+User experience: Users should be able to raise the question in natural language and the relevant article shall be showed and linked back with the factual knowledge network. These kind of knowledge need most on crowd mapping because every countries situation is different, but the information is very useful and hard to find in google search.
 
 
 ### 6. Show me similar white papers. Clustering on similar companies. 
@@ -47,11 +51,11 @@ User experience: Users should be able to raise the question in natural language 
  
 ### 7. Uncover investors supporting multiple projects.
 
-User experience: Users should be able to raise the question in natural language and the relevant map nodes (white papers or companies) shall be showed. The data for the investors of the companies can be from the open source community.
+User experience: Users should be able to raise the question in natural language and the relevant map nodes (white papers or companies) can show. The data for the investors of the companies can be from the open source community.
 
 ### 8. Associate smart contracts to access expertise.
 
-User experience: For project owner who wants to access the developers with certain skills, he/she can query using natural language and get the resource map. The search and hire payment commitment are based on the smart contract of the projects with ChainMap platform (such as I agree to pay ChainMap for certain amount of the tokens to find the right talents and when I hire the person, I plan to pay certain tokens to reward ChainMap). 
+User experience: For project owner who wants to access the developers with certain skills, he/she can query using natural language and get the resource map. The search and hire payment commitment are based on the smart contract of the projects with ChainMap platform (Example: I agree to pay ChainMap for certain amount of the tokens to find the right talents and when I hire the person, I plan to pay certain tokens to reward ChainMap). 
 
 # Key principals chainmap of V3.0 (open source map)
 
