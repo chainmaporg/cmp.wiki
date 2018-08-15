@@ -55,7 +55,7 @@ User experience: For project owner who wants to access the developers with certa
 
 # Key principals chainmap of V3.0 (open source map)
 
-1. The knowledge open source map can be created and enhanced by the community and the mapping was recorded in the Blockchain.
+1. The knowledge open source map can be created and enhanced by the community and the map build (mapping) transactions were recorded in the Blockchain for certification and rewards.
 
 2. Developers gain reputation by contributing to a better version of the map by engaging with the games (mapping).
 
