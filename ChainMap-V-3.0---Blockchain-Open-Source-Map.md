@@ -78,7 +78,7 @@ The example of the knowledge map is show a factual knowledge network which shows
 # V3.0 Categories
 
 ## Token Services
-### General Smart Contract to support any mapping transactions (5)
+### General Smart Contract to support any mapping transactions
 Mapping transactions are the actions which make the knowledge map better. This includes:
 
 * Adding/deleting a node, such as adding new training materials or making a node obsoleted. 
