@@ -245,4 +245,7 @@ ChainMap shall manage the applications, smart contract and server its customers 
 ## References
 
 [1] - Open street Map https://en.wikipedia.org/wiki/OpenStreetMap
+[2] - http://nifty.works/about/oqJZakwgd88aLz5O/block-chain-database#topic-article
+[3] - https://www.linkedin.com/pulse/chatbots-enterprise-george-zhao/
+
 
