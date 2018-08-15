@@ -41,7 +41,7 @@ User experience: Users should be able to raise the question in natural language 
 User experience: Users should be able to raise the question in natural language and the relevant article shall be showed and linked back with the factual knowledge network.
 
 
-### 6. Show me similar white papers. Clustering on similar companies. Possibility to browse and traverse key personalities.
+### 6. Show me similar white papers. Clustering on similar companies. 
 
 User experience: Users should be able to raise the question in natural language and the relevant map nodes (white papers or companies) shall be showed. The data for the similarity of these companies and white papers can be from the open source community.
  
