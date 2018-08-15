@@ -153,7 +153,7 @@ The project shall be a node within the map and developers can be connected into 
 A group of Developer(s) can add their successful project resources into ChainMap platform, including Architecture Diagram, project roadmap/timeline, source code, issue logs, testing and deployment logs. Example would be food security or audit
  trail of Medical equipment, medicine/drugs, vaccines. This will encourage other businesses, non-profit sponsors(such as Gates Foundation) to use these projects as templates for their own projects. Developer(s) can benefit by getting hired as consultants for future projects.
 
-## Widgets which enhance the user experience 10x
+## Widgets which powers the user experience described above
 
    a. Map widget to show the knowledge map (like google map)
 
