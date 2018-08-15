@@ -63,7 +63,8 @@ User experience: For project owner who wants to access the developers with certa
 
 4. The developer communication among peers and groups shall be greatly enhanced.
 
-The example of the knowledge map is (work from Nifty):
+The example of the knowledge map is show a factual knowledge network which shows the connections between entities (work from Nifty):
+
 ![Knowledge Map](https://github.com/chainmaporg/cmp/blob/master/roadmap/knowledge_map.jpg)
 
 # Xmind Graph on the work scope in one picture
@@ -74,7 +75,23 @@ The example of the knowledge map is (work from Nifty):
 
 ## Token Services
 ### General Smart Contract to support any mapping transactions (5)
-Mapping transactions are the actions which make the knowledge map better. This includes adding/deleting a node, such as adding new training materials or making a node obsoleted. The votes from the community are also needed to be recorded in the blockchain. The smart contract should be generic enough to support other vertical knowledge mapping. The storage(balance of the token and mapping activities) and the logic contract shall be separated. It should be easy to add new functions within the new smart contract framework.
+Mapping transactions are the actions which make the knowledge map better. This includes:
+
+* Adding/deleting a node, such as adding new training materials or making a node obsoleted. 
+* Changing the weight of the node through voting
+* Changing the attributes of the node (metadata)
+
+The smart contract storage shall include:
+* balance of the token for each account
+* mapping activities
+
+
+Design principals:
+
+* The smart contract should be generic enough to support other vertical knowledge mapping. 
+* The storage and the logic contract shall be separated. 
+
+It should be easy to add new functions within the new smart contract framework.
 
 Expected outcome: A new smart contract framework.
 
