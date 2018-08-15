@@ -96,7 +96,7 @@ It should be easy to add new functions within the new smart contract framework.
 Expected outcome: A new smart contract framework.
 
 
-## Developer Learn
+## Developer Learn and Engage
 
 ### Developer Search Solutions - find a area of map
 
@@ -113,8 +113,6 @@ One type of map nodes around one entity in the map are github projects. If devel
 Expected outcome: Github collection within chainmap and developers can engage. 
 
 
-## Developer Use it every day
-
 ### Developer can play a game quickly (mapping)
 
 A game is a effort for mapping by knowledge developers. The game board shows all the mapping activities.
@@ -125,13 +123,11 @@ The game is meaningful to developers because it can help them to learn and contr
 ### Get team built - Enable "city" build for multiple developers
 For a category of games (e.g. HyperLedger), we should be able to allow relevant developers get together and communicate each other. So people can discuss within that category ("city"). These developers can work together to build the map for the "city".
 
-### Get personal message (5)
+### Get personal message
 Peer to peer communication channel shall be enabled.
 
 ### Developer can share a solution map to his friends and get rewarded
 A url with one particular blockchain solution within Chainmap can be shared, and people can click and come back to Chainmap and have the view count increased. When the view count is coming from one member's contribution/referral, then the user shall get a reward by CMAP token.
-
-## Develope rank higher
 
 ### Post challenges - mapping invite
 
@@ -144,9 +140,6 @@ Answering a challenge is to build a new node or provide a solution map. Each ans
 ### Share articles - add a mapping node
 
 Sharing a article is to build a node. Users can put comments and vote on it.
-
-
-## Developer Gets project
 
 ### Blockchain record is seen as profile
 Developer's profile can be seen by project owners.
