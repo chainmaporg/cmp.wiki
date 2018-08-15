@@ -24,21 +24,21 @@ For people with these questions below. ChainMap shall build partnership with
 
 User experience: User should be raised the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different.
 
-2. Tell me about differences between Proofs-of-*Computation* (Work, stake, etch) at blockchain. Explain me the key differences.
+### 2. Tell me about differences between Proofs-of-*Computation* (Work, stake, etch) at blockchain. Explain me the key differences.
 
-3. Tell me what is utility and what is security, and why are they associated to blockchain.
+### 3. Tell me what is utility and what is security, and why are they associated to blockchain.
 
-4. Explain me how cryptography is transforming finance. Explain me the fundamental concepts to understand why and how blockchain can transform logistic in global supply (or food security, eg. WFP).
+### 4. Explain me how cryptography is transforming finance. Explain me the fundamental concepts to understand why and how blockchain can transform logistic in global supply (or food security, eg. WFP).
 
-5. Explain me which are the key legal aspects for running an ICOs. Show me the countries to do it, why it is better to do it there.
+### 5. Explain me which are the key legal aspects for running an ICOs. Show me the countries to do it, why it is better to do it there.
 
-6. Show me similar white papers. Clustering on similar companies. Possibility to browse and traverse key personalities. 
+### 6. Show me similar white papers. Clustering on similar companies. Possibility to browse and traverse key personalities. 
 
-7. Uncover key connections and advisors enrolled in multiple projects.
+### 7. Uncover key connections and advisors enrolled in multiple projects.
 
-8. Uncover investors supporting multiple projects.
+### 8. Uncover investors supporting multiple projects.
 
-9. Associate smart contracts to access expertise.
+### 9. Associate smart contracts to access expertise.
 
 # Key principals chainmap of V3.0 (open source map)
 
