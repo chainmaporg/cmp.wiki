@@ -1,6 +1,8 @@
 (Note: The V3.0 is based on the discussion between chainmap and Nifty (Luigi Assom) on the knowledge map integration initiative.)
 
-The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career. The V3.0 shall provide the easy-to-use tool - find solution, make contribution and get connections. The user's experience in ChainMap platform shall be a joyful "gaming" experience for a fastest learning and rewarding. 
+The vision of the chainmap is to allow developers to learn blockchain in a fastest way and rank higher so they can get a better career and in the same time allow the industry to build the best knowledge map through crowd souring. The V3.0 shall provide the easy-to-use tool - find solution, make contribution and get connections. The user's experience in ChainMap platform shall be a joyful "gaming" experience for a fastest learning and rewarding. 
+
+The idea of [New way of discovering new knowledge](https://www.linkedin.com/pulse/discovering-new-knowledge-from-brainstorming-essays-luigi-assom/) and [Open Street Map](https://en.wikipedia.org/wiki/OpenStreetMap) show case an important ways to build the knowledge map. But how to provide the best "route" to the user in the vast complex knowledge map is a key to resolve. And Chainmap is present such a way.
 
 The knowledge map with the extended connect network shall be the asset repository for the vertical industry. It shall enable a much accurate way to solution and people search.
 
