@@ -205,30 +205,20 @@ It shall be the association of the map and the solution query.
 
 ### e. People and project search easy (connect easy)
 
-Using the matching algorithm to find the best matching
+Using the matching algorithm to find the best matching.
 
-People Ranking are based on people's mapping capability which is recorded in Blockchain
+People Ranking are based on people's mapping capability which is recorded in Blockchain.
 
-Project ranking is also possible
+Project ranking is also possible.
 
 
-## Some key terms:
+## Nifty To Do
 
-The "city" of the map is the core entity which is predefined
+Responsible to provide the core map of network (through wikipedia extraction).
 
-The "poi" node of the map is the extensible node which can be added by users. 
+View the map and allow retrieve the map node info in chainmap screen (Chainmap needs to capture the user interaction).
 
-The general solution search is the general map finding.
-
-The personal solution search is the recommendation based on personal condition + general solution
-
-## Nifty
-
-Responsible to provide the core map of network (through wikipedia extraction)
-
-View the map and allow retrieve the map node info in chainmap screen (Chainmap needs to capture the user interaction)
-
-Allow adding the leave nodes in the map
+Allow adding/changing the leaf nodes in the map, for example delete an obsoleted article link.
 
    
 
