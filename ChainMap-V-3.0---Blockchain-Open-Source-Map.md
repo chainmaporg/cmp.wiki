@@ -166,6 +166,93 @@ The project shall be a node within the map and developers can be connected into 
 A group of Developer(s) can add their successful project resources into ChainMap platform, including Architecture Diagram, project roadmap/timeline, source code, issue logs, testing and deployment logs. Example would be food security or audit
  trail of Medical equipment, medicine/drugs, vaccines. This will encourage other businesses, non-profit sponsors(such as Gates Foundation) to use these projects as templates for their own projects. Developer(s) can benefit by getting hired as consultants for future projects.
 
+## Widgets which enhance the user experience 10x
+
+   a. Map widget to show the knowledge map (like google map)
+
+       The map shall show the "core map" the entities extracted from Nifity network (wikipedia reference)
+
+   b. The solution search Widget to show the query results (natural language) on the solution in map (highlight the nodes)
+
+   c. The info widget when people clicking on the map nodes
+
+   d. The edit widget when people edit (add) the node.
+
+   e. Personal recommendation widget (chainmap user profile)
+
+   f. Solution addition widget (chainmap users can add the solution and relevant map)
+
+## Some example user experiences
+
+### a. Solution search extremely easy
+
+The user can use natural language to search the solution such as " Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.", Long term, we can use "chatbot" way to do it. See: https://www.linkedin.com/pulse/chatbots-enterprise-george-zhao/, Short term, we can build our solution list and make a best match on what user typed and what is available in the list.
+
+ 
+### b. Learning through map navigation
+
+       The highlighted nodes shall be the "interests" of the user and the relevant entities of the solution.
+
+        Personal recommendation plays a major role here.
+
+
+
+### c. People can add the node (leaf nodes) to the core map and the records are stored in Blockchain
+
+      - Share article (add leaf nodes)
+
+      - Add person (add leaf nodes)
+
+      - Add projects (add leaf nodes)
+
+
+
+### d. Solution add easy
+
+      - It shall be the association of the map and the solution query.
+
+
+
+### e. People and project search easy (connect easy)
+
+      - Using the matching algorithm to find the best matching
+
+      - People Ranking are based on people's mapping capability which is recorded in Blockchain
+
+      - Project ranking is also possible
+
+
+## Some key terms:
+
+    - The "city" of the map is the core entity which is predefined
+
+    - The "poi" node of the map is the extensible node which can be added by users. 
+
+    - The general solution search is the general map finding.
+
+    - The personal solution search is the recommendation based on personal condition + general solution
+
+    Nifty:
+
+    - Responsible to provide the core map of network (through wikipedia extraction)
+
+    - View the map and allow retrieve the map node info in chainmap screen (Chainmap needs to capture the user interaction)
+
+    - Allow adding the leave nodes in the map
+
+   
+
+## Chainmap and Nifty Roles:
+
+    - Nifty shall manage the map network DB and services including visualisation and interactions. 
+
+    - ChainMap shall manage the applications, smart contract and server its customers using the best user experience
+
+
+
+
+   
+
 ## References
 
 [1] - Open street Map https://en.wikipedia.org/wiki/OpenStreetMap
