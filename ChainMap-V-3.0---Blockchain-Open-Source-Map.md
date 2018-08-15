@@ -22,7 +22,7 @@ For people with these questions below. ChainMap shall build partnership with
 
 1. Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.
 
-**User experience:** User should be raised the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different.
+User experience: User should be raised the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different.
 
 2. Tell me about differences between Proofs-of-*Computation* (Work, stake, etch) at blockchain. Explain me the key differences.
 
