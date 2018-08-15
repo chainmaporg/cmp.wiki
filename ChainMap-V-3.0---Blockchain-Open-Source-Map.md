@@ -191,62 +191,62 @@ The user can use natural language to search the solution such as " Tell me how t
  
 ### b. Learning through map navigation
 
-       The highlighted nodes shall be the "interests" of the user and the relevant entities of the solution.
+The highlighted nodes shall be the "interests" of the user and the relevant entities of the solution.
 
-        Personal recommendation plays a major role here.
+Personal recommendation plays a major role here.
 
 
 
 ### c. People can add the node (leaf nodes) to the core map and the records are stored in Blockchain
 
-      - Share article (add leaf nodes)
+* Share article (add leaf nodes)
 
-      - Add person (add leaf nodes)
+* Add person (add leaf nodes)
 
-      - Add projects (add leaf nodes)
+* Add projects (add leaf nodes)
 
 
 
 ### d. Solution add easy
 
-      - It shall be the association of the map and the solution query.
+It shall be the association of the map and the solution query.
 
 
 
 ### e. People and project search easy (connect easy)
 
-      - Using the matching algorithm to find the best matching
+Using the matching algorithm to find the best matching
 
-      - People Ranking are based on people's mapping capability which is recorded in Blockchain
+People Ranking are based on people's mapping capability which is recorded in Blockchain
 
-      - Project ranking is also possible
+Project ranking is also possible
 
 
 ## Some key terms:
 
-    - The "city" of the map is the core entity which is predefined
+The "city" of the map is the core entity which is predefined
 
-    - The "poi" node of the map is the extensible node which can be added by users. 
+The "poi" node of the map is the extensible node which can be added by users. 
 
-    - The general solution search is the general map finding.
+The general solution search is the general map finding.
 
-    - The personal solution search is the recommendation based on personal condition + general solution
+The personal solution search is the recommendation based on personal condition + general solution
 
-    Nifty:
+## Nifty
 
-    - Responsible to provide the core map of network (through wikipedia extraction)
+Responsible to provide the core map of network (through wikipedia extraction)
 
-    - View the map and allow retrieve the map node info in chainmap screen (Chainmap needs to capture the user interaction)
+View the map and allow retrieve the map node info in chainmap screen (Chainmap needs to capture the user interaction)
 
-    - Allow adding the leave nodes in the map
+Allow adding the leave nodes in the map
 
    
 
 ## Chainmap and Nifty Roles:
 
-    - Nifty shall manage the map network DB and services including visualisation and interactions. 
+Nifty shall manage the map network DB and services including visualisation and interactions. 
 
-    - ChainMap shall manage the applications, smart contract and server its customers using the best user experience
+ChainMap shall manage the applications, smart contract and server its customers using the best user experience
 
 
 
