@@ -7,11 +7,13 @@ Developers' digital asset - the contribution to the blockchain knowledge map (ch
 
 # Challenges
 
-The problems in the current eco-system where chainmap V3.0 shall address accordingly:
+1. Learning challenge
 
-1. Slow to learn a relevant end to end solution because of the complexity of the domain and huge number of mislead info.
+It is slow to learn a relevant end to end solution because of the complexity of the domain and huge number of mislead info. The article you found in Stack Overflow or Google search is often the one technical aspect oriented rather than an end to end solution oriented. For people who are looking for solution map or the learning materials around the solution map, it is often lacked the context sensitive info for a best learning path.
 
-2. Hard to connect with relevant people and companies because the players are not in one place and no background and capability check to know these people.
+2. Connect Challenge
+
+It is hard to connect with relevant people and companies because the players are all around the world and no background and capability check to know these people. The reason for a high cost of the recruiting fees is the lacking of a good connect platform especially for freelancers.
 
 # Example solution of the chainmap of V3.0
 
