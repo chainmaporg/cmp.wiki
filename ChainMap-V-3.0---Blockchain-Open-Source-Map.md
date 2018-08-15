@@ -22,23 +22,36 @@ For people with these questions below. ChainMap shall build partnership with
 
 ### 1. Tell me how to set up a blockchain for simplest Dapp. What do I have to know, where I should look at to get more information.
 
-User experience: User should be raised the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different.
+User experience: Users should be able to raise the question in natural language and the knowledge map should be able to show. Based on the user's profile information(e.g. an UI developer or an IPFS developer). The details of the map can be different. By clicking on the map nodes, the information shall be able to show easily. 
 
 ### 2. Tell me about differences between Proofs-of-*Computation* (Work, stake, etch) at blockchain. Explain me the key differences.
 
+User experience: Users should be able to raise the question in natural language and the generic knowledge map should be able to show with two or more topics in the query. 
+
 ### 3. Tell me what is utility and what is security, and why are they associated to blockchain.
+
+User experience: Users should be able to raise the question in natural language and the generic knowledge map should be able to show. There could be an article which is best described the difference as one extended node in the map and it can be showed and the article can linked back to the original factual knowledge network.
 
 ### 4. Explain me how cryptography is transforming finance. Explain me the fundamental concepts to understand why and how blockchain can transform logistic in global supply (or food security, eg. WFP).
 
+User experience: Users should be able to raise the question in natural language and the solution map should be able to show with examples of the supply chain use cases. 
+
 ### 5. Explain me which are the key legal aspects for running an ICOs. Show me the countries to do it, why it is better to do it there.
 
-### 6. Show me similar white papers. Clustering on similar companies. Possibility to browse and traverse key personalities. 
+User experience: Users should be able to raise the question in natural language and the relevant article shall be showed and linked back with the factual knowledge network.
 
-### 7. Uncover key connections and advisors enrolled in multiple projects.
 
-### 8. Uncover investors supporting multiple projects.
+### 6. Show me similar white papers. Clustering on similar companies. Possibility to browse and traverse key personalities.
 
-### 9. Associate smart contracts to access expertise.
+User experience: Users should be able to raise the question in natural language and the relevant map nodes (white papers or companies) shall be showed. The data for the similarity of these companies and white papers can be from the open source community.
+ 
+### 7. Uncover investors supporting multiple projects.
+
+User experience: Users should be able to raise the question in natural language and the relevant map nodes (white papers or companies) shall be showed. The data for the investors of the companies can be from the open source community.
+
+### 8. Associate smart contracts to access expertise.
+
+User experience: For project owner who wants to access the developers with certain skills, he/she can query using natural language and get the resource map. The search and hire payment commitment are based on the smart contract of the projects with ChainMap platform (such as I agree to pay ChainMap for certain amount of the tokens to find the right talents and when I hire the person, I plan to pay certain tokens to reward ChainMap). 
 
 # Key principals chainmap of V3.0 (open source map)
 
