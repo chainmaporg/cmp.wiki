@@ -155,19 +155,19 @@ A group of Developer(s) can add their successful project resources into ChainMap
 
 ## Widgets which powers the user experience described above
 
-   a. Map widget to show the knowledge map (like google map)
+a. Map widget to show the knowledge map (like google map)
 
-       The map shall show the "core map" the entities extracted from Nifity network (wikipedia reference)
+The map shall show the "core map" the entities extracted from Nifity network (wikipedia reference)
 
-   b. The solution search Widget to show the query results (natural language) on the solution in map (highlight the nodes)
+b. The solution search Widget to show the query results (natural language) on the solution in map (highlight the nodes)
 
-   c. The info widget when people clicking on the map nodes
+c. The info widget when people clicking on the map nodes
 
-   d. The edit widget when people edit (add) the node.
+d. The edit widget when people edit (add) the node.
 
-   e. Personal recommendation widget (chainmap user profile)
+e. Personal recommendation widget (chainmap user profile)
 
-   f. Solution addition widget (chainmap users can add the solution and relevant map)
+f. Solution addition widget (chainmap users can add the solution and relevant map)
 
 ## Some example user experiences
 
