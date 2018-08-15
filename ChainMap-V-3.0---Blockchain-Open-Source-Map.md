@@ -220,6 +220,16 @@ Project ranking is also possible.
 
 The people and porjects are special nodes in the network, so basically it is based on the node finding algorithm.
 
+## ChainMap data repository and Search Engine and AI ranking
+
+In ChainMap side, we have these two main data repo:
+1. The document repo which is stored an indexed lucene repo which can be keyword search and ranking. With 3.0
+Every doc shall be associated with the knowledge map node id
+
+2. Customer interaction database which is stored in mysql database for measure the activities of the entities. Such as user's click and person to person messaging.
+
+3. The blockchain storage which storing the mapping transactions and incentive smart contracts.
+
 
 ## Nifty To Do
 
