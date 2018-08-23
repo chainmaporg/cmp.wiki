@@ -2,9 +2,11 @@ Based on [Readme](https://github.com/chainmaporg/cmp) to get the info for the en
 Steps for github (sample command):
 
 1. Get source - git clone chainmap project
-   git clone https://github.com/chainmaporg/cmp
+
+   > git clone https://github.com/chainmaporg/cmp
 
 2. Check the latest from master
+
    git pull origin master
 
 3. Create a new branch
