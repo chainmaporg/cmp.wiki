@@ -27,7 +27,7 @@ Steps for github (sample command):
 
 6. Push the code into remote - careful, NEVER do "git push origin master" directly, use a branch and PR to do
    
-   > git push origin <branchname>
+   > git push origin some-branch-name
    
 7. In the github web UI, create PR
    
