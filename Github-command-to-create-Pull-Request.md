@@ -11,7 +11,7 @@ Steps for github (sample command):
 
 3. Create a new branch
 
-   > git checkout -b <branch-name>
+   > git checkout -b some-branch-name
 
 4. Check the branch
 
