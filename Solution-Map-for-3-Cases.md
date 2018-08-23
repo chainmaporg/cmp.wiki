@@ -25,7 +25,8 @@ _Description: “Truffle is the de facto framework for creating smart contracts 
 ### Step 5: Audit your code for any bugs and security flaws
 * BountyOne Decentralized Audits <br/>
 https://bountyone.io/auditsLanding <br/>
-_Description: A decentralized auditing platform that harnesses the best blockchain engineers and auditors_
+_Description: A decentralized auditing platform that harnesses the best blockchain engineers and auditors_ <br/>
+
 
 
 
