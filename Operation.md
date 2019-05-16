@@ -48,3 +48,4 @@ Server 2 (search server)
 *   java -jar job_postings.jar /home/public_repo/job_postings/
 *   java -jar challenges.jar /home/public_repo/challenges/
 *   java -jar knowledge.jar /home/public_repo/knowledge/
+*   cd /home/search/script; python jsonindexer.py -p /home/public_repo
